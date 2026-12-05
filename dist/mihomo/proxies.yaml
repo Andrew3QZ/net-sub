@@ -1,4 +1,34 @@
 proxies:
+  - name: "ss-202.50.253.18-19999"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.27-19999"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-196.196.148.85-443"
+    type: vless
+    server: "196.196.148.85"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "firefox"
+  - name: "ss-202.50.253.54-19999"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-196.242.3.9-443"
+    type: vless
+    server: "196.242.3.9"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    client-fingerprint: "chrome"
   - name: "vless-95.174.68.188-14430"
     type: vless
     server: "95.174.68.188"
@@ -80,26 +110,6 @@ proxies:
       "path": "/"
       headers:
         "Host": "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
-  - name: "vless-saas.sin.fan-443"
-    type: vless
-    server: "saas.sin.fan"
-    port: 443
-    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
-    network: ws
-    ws-opts:
-      "path": "/ranking/htmfp=chrome"
-      headers:
-        "Host": "v2n6.11676767.xyz"
-  - name: "vless-91.199.147.41-443"
-    type: vless
-    server: "91.199.147.41"
-    port: 443
-    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
-    network: ws
-    ws-opts:
-      "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chromesecurity=tls"
-      headers:
-        "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
   - name: "vless-104.26.13.31-8080"
     type: vless
     server: "104.26.13.31"
@@ -116,32 +126,34 @@ proxies:
     port: 443
     uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
     client-fingerprint: "firefox"
-  - name: "vless-213.111.177.107-443"
+  - name: "vless-179.254.166.7-443"
     type: vless
-    server: "213.111.177.107"
+    server: "179.254.166.7"
     port: 443
-    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
-    network: ws
-    ws-opts:
-      "path": "/fp=chromesecurity=tls"
-      headers:
-        "Host": "vlso5.1d.mom"
+    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
+    client-fingerprint: "chrome"
+  - name: "vless-196.196.149.18-443"
+    type: vless
+    server: "196.196.149.18"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    client-fingerprint: "chrome"
   - name: "vless-46.247.109.135-443"
     type: vless
     server: "46.247.109.135"
     port: 443
     uuid: "e5827b6d-aa77-4ab8-a670-24193cfd1ec5"
     client-fingerprint: "firefox"
-  - name: "vless-xray-bzvhnc.cranl.net-443"
+  - name: "vless-xray-c02-3pkt1e.cranl.net-443"
     type: vless
-    server: "xray-bzvhnc.cranl.net"
+    server: "xray-c02-3pkt1e.cranl.net"
     port: 443
-    uuid: "3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07"
+    uuid: "7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370"
     network: ws
     ws-opts:
       "path": "/vlessfp=chrome"
       headers:
-        "Host": "xray-bzvhnc.cranl.net"
+        "Host": "xray-c02-3pkt1e.cranl.net"
   - name: "vless-detun.primesell.ir-3535"
     type: vless
     server: "detun.primesell.ir"
@@ -209,23 +221,6 @@ proxies:
       "path": "/vless/"
       headers:
         "Host": "ov-germany1.09vpn.com"
-  - name: "vless-165.231.157.178-8443"
-    type: vless
-    server: "165.231.157.178"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    client-fingerprint: "firefox"
-  - name: "vless-196.198.111.173-8443"
-    type: vless
-    server: "196.198.111.173"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    client-fingerprint: "firefox"
-  - name: "vless-196.198.111.166-8443"
-    type: vless
-    server: "196.198.111.166"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
   - name: "vless-45.144.234.157-14430"
     type: vless
     server: "45.144.234.157"
@@ -276,12 +271,6 @@ proxies:
     server: "node-uk.connectsuite.org"
     port: 8443
     uuid: "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
-  - name: "vless-85.90.197.220-443"
-    type: vless
-    server: "85.90.197.220"
-    port: 443
-    uuid: "8f704ed6-9a1a-4d04-94dd-1bff501716de"
-    client-fingerprint: "chrome"
   - name: "vless-wallweb1.shipzo.tech-443"
     type: vless
     server: "wallweb1.shipzo.tech"
@@ -318,12 +307,6 @@ proxies:
       "path": "/announcementfp=random"
       headers:
         "Host": "jp-osa.862400.xyz"
-  - name: "vless-jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com-443"
-    type: vless
-    server: "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com"
-    port: 443
-    uuid: "8c77c9ba-92ee-4869-88b3-ab37a57631ac"
-    client-fingerprint: "chrome"
   - name: "vless-193.111.30.37-443"
     type: vless
     server: "193.111.30.37"
@@ -342,6 +325,12 @@ proxies:
     network: ws
     ws-opts:
       "path": "/"
+  - name: "vless-47.80.19.173-2053"
+    type: vless
+    server: "47.80.19.173"
+    port: 2053
+    uuid: "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de"
+    client-fingerprint: "chrome"
   - name: "vless-8.6.112.86-8080"
     type: vless
     server: "8.6.112.86"
@@ -362,17 +351,23 @@ proxies:
       "path": "/"
       headers:
         "Host": "free.nadun.store"
+  - name: "vless-89.40.0.183-443"
+    type: vless
+    server: "89.40.0.183"
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    client-fingerprint: "firefox"
   - name: "vless-94.183.234.245-443"
     type: vless
     server: "94.183.234.245"
     port: 443
     uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
     client-fingerprint: "qq"
-  - name: "vless-46.247.41.18-443"
+  - name: "vless-6bf329t.nl22.h1clayd.shop-443"
     type: vless
-    server: "46.247.41.18"
+    server: "6bf329t.nl22.h1clayd.shop"
     port: 443
-    uuid: "81c91c05-179f-4b87-95ca-3306677fb310"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     client-fingerprint: "firefox"
   - name: "vless-188.225.38.82-443"
     type: vless
@@ -398,12 +393,6 @@ proxies:
     port: 443
     uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
     client-fingerprint: "firefox"
-  - name: "vless-196.196.148.85-443"
-    type: vless
-    server: "196.196.148.85"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    client-fingerprint: "chrome"
   - name: "vless-91.215.43.114-443"
     type: vless
     server: "91.215.43.114"
@@ -414,12 +403,6 @@ proxies:
       "path": "/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls"
       headers:
         "Host": "session.stream-stars.org"
-  - name: "vless-data2.inboxlv.app-443"
-    type: vless
-    server: "data2.inboxlv.app"
-    port: 443
-    uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
-    client-fingerprint: "firefox"
   - name: "vless-193.27.90.186-443"
     type: vless
     server: "193.27.90.186"
@@ -468,12 +451,6 @@ proxies:
     port: 443
     uuid: "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1"
     client-fingerprint: "chrome"
-  - name: "vless-ru1.japancase.site-443"
-    type: vless
-    server: "ru1.japancase.site"
-    port: 443
-    uuid: "db80088c-32a1-4cb8-a907-0f3cb7844152"
-    client-fingerprint: "edge"
   - name: "vless-xssite.webredirect.org-443"
     type: vless
     server: "xssite.webredirect.org"
@@ -502,11 +479,27 @@ proxies:
       "path": "/vless"
       headers:
         "Host": "5.178.109.174"
-  - name: "vless-172.104.55.246-443"
+  - name: "vless-94.185.83.38-443"
     type: vless
-    server: "172.104.55.246"
+    server: "94.185.83.38"
     port: 443
-    uuid: "076799f8-d922-4bf1-805d-e758e6eb925f"
+    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
+    client-fingerprint: "chrome"
+  - name: "vless-cdn.plumstatic.com-443"
+    type: vless
+    server: "cdn.plumstatic.com"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    network: ws
+    ws-opts:
+      "path": "/wsfp=chrome"
+      headers:
+        "Host": "cdn.plumstatic.com"
+  - name: "vless-5.34.177.164-443"
+    type: vless
+    server: "5.34.177.164"
+    port: 443
+    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
     client-fingerprint: "chrome"
   - name: "vless-147.93.173.45-10444"
     type: vless
@@ -514,16 +507,16 @@ proxies:
     port: 10444
     uuid: "75c5f51b-d548-4eab-a26e-aa10fc3dbc7b"
     client-fingerprint: "safari"
-  - name: "vless-789156.xyz-443"
+  - name: "vless-162.159.152.4-443"
     type: vless
-    server: "789156.xyz"
+    server: "162.159.152.4"
     port: 443
-    uuid: "5f11c240-89df-494c-9c81-8b619023bb58"
+    uuid: "f2a73750-3087-48ff-a763-1348c15dce68"
     network: ws
     ws-opts:
-      "path": "/fp=chromefp=chromesecurity=tls"
+      "path": "/fp=chrome"
       headers:
-        "Host": "789156.xyz"
+        "Host": "rAyAn-007.mAxImA.DpDnS.OrG"
   - name: "vless-172.67.74.177-2083"
     type: vless
     server: "172.67.74.177"
@@ -559,6 +552,12 @@ proxies:
     server: "199.102.217.41"
     port: 443
     uuid: "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6"
+    client-fingerprint: "chrome"
+  - name: "vless-148.135.86.162-10000"
+    type: vless
+    server: "148.135.86.162"
+    port: 10000
+    uuid: "327b1113-049e-4256-8d72-8815643dbb65"
     client-fingerprint: "chrome"
   - name: "vless-188.114.97.1-443"
     type: vless
@@ -605,12 +604,6 @@ proxies:
     port: 8118
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
-  - name: "ss-51.222.200.165-5000"
-    type: ss
-    server: "51.222.200.165"
-    port: 5000
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
   - name: "ss-51.222.136.236-8882"
     type: ss
     server: "51.222.136.236"
@@ -833,13 +826,13 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.27-19999"
+  - name: "ss-202.50.253.27-19999-2"
     type: ss
     server: "202.50.253.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.54-19999"
+  - name: "ss-202.50.253.54-19999-2"
     type: ss
     server: "202.50.253.54"
     port: 19999
@@ -899,6 +892,12 @@ proxies:
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.181-8080"
+    type: ss
+    server: "82.38.31.181"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
   - name: "ss-90.156.203.62-5112"
     type: ss
     server: "90.156.203.62"
@@ -935,30 +934,12 @@ proxies:
     port: 42878
     cipher: "chacha20-ietf-poly1305"
     password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
-  - name: "ss-23.150.152.38-19999"
+  - name: "ss-38.91.107.188-19999"
     type: ss
-    server: "23.150.152.38"
+    server: "38.91.107.188"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-137.184.89.151-19999"
-    type: ss
-    server: "137.184.89.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.128.66.32-19999"
-    type: ss
-    server: "38.128.66.32"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-138.197.89.234-28960"
-    type: ss
-    server: "138.197.89.234"
-    port: 28960
-    cipher: "chacha20-ietf-poly1305"
-    password: "DZRy4Q3QH0jUGfKFl2jDCZ"
   - name: "ss-102.37.156.224-443"
     type: ss
     server: "102.37.156.224"
@@ -971,16 +952,6 @@ proxies:
     port: 16233
     cipher: "chacha20-ietf-poly1305"
     password: "Xsy8Ox4yOV3xLlpxtjzs3X"
-  - name: "trojan-www.wto.org-8443"
-    type: trojan
-    server: "www.wto.org"
-    port: 8443
-    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "jiangjc.pages.dev"
   - name: "trojan-104.18.35.86-2096"
     type: trojan
     server: "104.18.35.86"
@@ -991,6 +962,16 @@ proxies:
       "path": "/"
       headers:
         "Host": "321dfbc6.uir-9i6.pages.dev"
+  - name: "trojan-www.wto.org-8443"
+    type: trojan
+    server: "www.wto.org"
+    port: 8443
+    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "jiangjc.pages.dev"
   - name: "trojan-47.250.84.25-443"
     type: trojan
     server: "47.250.84.25"
@@ -1018,7 +999,7 @@ proxies:
       headers:
         "Host": "itunes.apple.com"
     client-fingerprint: "chrome"
-  - name: "ss-202.50.253.18-19999"
+  - name: "ss-202.50.253.18-19999-2"
     type: ss
     server: "202.50.253.18"
     port: 19999
@@ -1057,12 +1038,6 @@ proxies:
       headers:
         "Host": "itunes.apple.com"
     client-fingerprint: "chrome"
-  - name: "vless-103.234.53.85-443"
-    type: vless
-    server: "103.234.53.85"
-    port: 443
-    uuid: "6495846c-991c-4e99-a555-da4f06599c4b"
-    client-fingerprint: "chrome"
   - name: "vless-sky1.tw.fastline0927.com-443"
     type: vless
     server: "sky1.tw.fastline0927.com"
@@ -1093,6 +1068,805 @@ proxies:
     port: 443
     uuid: "35c12d8c-1bcd-48b1-a0fa-fa49e2bea388"
     client-fingerprint: "chrome"
+  - name: "trojan-eukhost.com-443"
+    type: trojan
+    server: "eukhost.com"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "0o3vr2n5k2.bpuk2026.top"
+  - name: "trojan-43651efe.cf.877774.xyz-443"
+    type: trojan
+    server: "43651efe.cf.877774.xyz"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-23.227.38.99-443"
+    type: trojan
+    server: "23.227.38.99"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-sclass-c2.catcat321.com-20003"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+  - name: "vless-poland.richforever.ru-443"
+    type: vless
+    server: "poland.richforever.ru"
+    port: 443
+    uuid: "71458a61-c75b-4413-9862-e3b02518d16e"
+    client-fingerprint: "chrome"
+  - name: "trojan-88.218.92.205-443"
+    type: trojan
+    server: "88.218.92.205"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "0o3vr2n5k2.bpuk2026.top"
+  - name: "trojan-165.22.87.79-443"
+    type: trojan
+    server: "165.22.87.79"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "0o3vr2n5k2.bpuk2026.top"
+  - name: "trojan-77.239.98.161-443"
+    type: trojan
+    server: "77.239.98.161"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "0o3vr2n5k2.bpuk2026.top"
+  - name: "vmess-47.244.120.197-36703"
+    type: vmess
+    server: "47.244.120.197"
+    port: 36703
+    uuid: "45b83519-9c4f-4052-a11b-02e017b636d4"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      "path": "/arki"
+  - name: "vmess-47.244.120.197-23026"
+    type: vmess
+    server: "47.244.120.197"
+    port: 23026
+    uuid: "b9de1bc9-baa7-41ac-86f7-ccd59695cb21"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      "path": "/arki"
+      headers:
+        "Host": "47.244.120.197"
+  - name: "trojan-165.245.181.78-443"
+    type: trojan
+    server: "165.245.181.78"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-23.147.232.7-2096"
+    type: trojan
+    server: "23.147.232.7"
+    port: 2096
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-91.99.169.165-8443"
+    type: trojan
+    server: "91.99.169.165"
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-179.255.123.150-2053"
+    type: trojan
+    server: "179.255.123.150"
+    port: 2053
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-141.98.41.28-443"
+    type: trojan
+    server: "141.98.41.28"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "trojan-64.226.100.119-443"
+    type: trojan
+    server: "64.226.100.119"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "44-ml-2.ccc4vortex.top"
+  - name: "trojan-62.171.141.237-2053"
+    type: trojan
+    server: "62.171.141.237"
+    port: 2053
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "44-ml-2.ccc4vortex.top"
+  - name: "trojan-179.43.156.121-443"
+    type: trojan
+    server: "179.43.156.121"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "44-ml-2.ccc4vortex.top"
+  - name: "trojan-85.237.207.141-443"
+    type: trojan
+    server: "85.237.207.141"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "44-ml-2.ccc4vortex.top"
+  - name: "trojan-46.250.244.12-443"
+    type: trojan
+    server: "46.250.244.12"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "44-ml-2.ccc4vortex.top"
+  - name: "vless-8d3887t.nl25.h1clayd.shop-443"
+    type: vless
+    server: "8d3887t.nl25.h1clayd.shop"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    client-fingerprint: "firefox"
+  - name: "vless-196.240.5.22-443"
+    type: vless
+    server: "196.240.5.22"
+    port: 443
+    uuid: "7d01ce6f-a998-4f16-b76f-ca42461d44f3"
+    client-fingerprint: "chrome"
+  - name: "vless-666c5ax.pl7.nodegate.club-443"
+    type: vless
+    server: "666c5ax.pl7.nodegate.club"
+    port: 443
+    uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
+    client-fingerprint: "firefox"
+  - name: "vless-bmw.sdohnite.org-52006"
+    type: vless
+    server: "bmw.sdohnite.org"
+    port: 52006
+    uuid: "db68bdb8-4f2f-32c8-8ac3-bc82d3c1b13f"
+    client-fingerprint: "firefox"
+  - name: "vless-196.196.148.227-443"
+    type: vless
+    server: "196.196.148.227"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    client-fingerprint: "firefox"
+  - name: "trojan-206.189.151.133-443"
+    type: trojan
+    server: "206.189.151.133"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "hkk-2-8hhh.ccc3cosmo.top"
+  - name: "vless-cdn-genshin-v4-sg.damaoooo.com-443"
+    type: vless
+    server: "cdn-genshin-v4-sg.damaoooo.com"
+    port: 443
+    uuid: "bc473a68-a21a-407b-a0d3-35bb204bf26a"
+    client-fingerprint: "chrome"
+  - name: "vless-153.56.230.6-443"
+    type: vless
+    server: "153.56.230.6"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "edge"
+  - name: "trojan-t2w2t2w2.bpca2026.top-443"
+    type: trojan
+    server: "t2w2t2w2.bpca2026.top"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "t2w2t2w2.bpca2026.top"
+  - name: "trojan-zhilegelian444.bpca2026.top-443"
+    type: trojan
+    server: "zhilegelian444.bpca2026.top"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "zhilegelian444.bpca2026.top"
+  - name: "trojan-159.195.76.131-443"
+    type: trojan
+    server: "159.195.76.131"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-141.98.41.80-443"
+    type: trojan
+    server: "141.98.41.80"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-186.241.106.5-443"
+    type: trojan
+    server: "186.241.106.5"
+    port: 443
+    password: "qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3"
+  - name: "trojan-193.219.97.183-443"
+    type: trojan
+    server: "193.219.97.183"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "vless-48.102.48.94-443"
+    type: vless
+    server: "48.102.48.94"
+    port: 443
+    uuid: "8c0676ea-ac9f-4de5-9c6f-b0de31e38704"
+    client-fingerprint: "chrome"
+  - name: "trojan-141.98.41.29-443"
+    type: trojan
+    server: "141.98.41.29"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-172.86.126.128-443"
+    type: trojan
+    server: "172.86.126.128"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-131.196.254.151-443"
+    type: trojan
+    server: "131.196.254.151"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-45.192.200.133-443"
+    type: trojan
+    server: "45.192.200.133"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-35.78.169.69-443"
+    type: trojan
+    server: "35.78.169.69"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-216.238.79.83-8443"
+    type: trojan
+    server: "216.238.79.83"
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-5.181.158.96-443"
+    type: trojan
+    server: "5.181.158.96"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "vless-cccc.88-02.kdns.fr-443"
+    type: vless
+    server: "cccc.88-02.kdns.fr"
+    port: 443
+    uuid: "33275620-4a54-4c21-b7e2-4297f07ee92d"
+    client-fingerprint: "chrome"
+  - name: "trojan-107.170.49.53-443"
+    type: trojan
+    server: "107.170.49.53"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-206.189.146.48-443"
+    type: trojan
+    server: "206.189.146.48"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "vless-196.196.149.34-443"
+    type: vless
+    server: "196.196.149.34"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "qq"
+  - name: "trojan-104.248.153.206-443"
+    type: trojan
+    server: "104.248.153.206"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "vless-guessable-turnpikes.cdn-content.com-443"
+    type: vless
+    server: "guessable-turnpikes.cdn-content.com"
+    port: 443
+    uuid: "977a195d-42cd-4ebe-be36-19eb15ce79fb"
+    network: ws
+    ws-opts:
+      "path": "/wsfp=chrome"
+      headers:
+        "Host": "guessable-turnpikes.cdn-content.com"
+  - name: "trojan-132.243.28.205-443"
+    type: trojan
+    server: "132.243.28.205"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "trojan-47.250.81.46-2087"
+    type: trojan
+    server: "47.250.81.46"
+    port: 2087
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: ws
+    ws-opts:
+      "path": "/images"
+      headers:
+        "Host": "uuu-2-8uuu.ccc3cosmo.top"
+  - name: "vmess-www.shopify.com-443"
+    type: vmess
+    server: "www.shopify.com"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      "path": "/hls/cctv5phd.m3u8"
+      headers:
+        "Host": "guanwang.awsno.com"
+  - name: "vmess-188.114.99.137-443"
+    type: vmess
+    server: "188.114.99.137"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      "path": "/hls/cctv5phd.m3u8"
+      headers:
+        "Host": "guanwang.awsno.com"
+  - name: "vmess-104.18.42.163-443"
+    type: vmess
+    server: "104.18.42.163"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      "path": "/hls/cctv5phd.m3u8"
+      headers:
+        "Host": "guanwang.awsno.com"
+  - name: "vmess-172.64.145.93-443"
+    type: vmess
+    server: "172.64.145.93"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      "path": "/hls/cctv5phd.m3u8"
+      headers:
+        "Host": "guanwang.awsno.com"
+  - name: "ss-202.50.253.27-19999-3"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.18-19999-3"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.54-19999-3"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.45-19999-2"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.99-19999-2"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.72-19999-2"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-saas.sin.fan-443"
+    type: vless
+    server: "saas.sin.fan"
+    port: 443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: ws
+    ws-opts:
+      "path": "/ranking/htmfp=chrome"
+      headers:
+        "Host": "v2n6.11676767.xyz"
+  - name: "vless-91.199.147.41-443"
+    type: vless
+    server: "91.199.147.41"
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    network: ws
+    ws-opts:
+      "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chromesecurity=tls"
+      headers:
+        "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+  - name: "vless-213.111.177.107-443"
+    type: vless
+    server: "213.111.177.107"
+    port: 443
+    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    network: ws
+    ws-opts:
+      "path": "/fp=chromesecurity=tls"
+      headers:
+        "Host": "vlso5.1d.mom"
+  - name: "vless-xray-bzvhnc.cranl.net-443"
+    type: vless
+    server: "xray-bzvhnc.cranl.net"
+    port: 443
+    uuid: "3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07"
+    network: ws
+    ws-opts:
+      "path": "/vlessfp=chrome"
+      headers:
+        "Host": "xray-bzvhnc.cranl.net"
+  - name: "vless-165.231.157.178-8443"
+    type: vless
+    server: "165.231.157.178"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    client-fingerprint: "firefox"
+  - name: "vless-196.198.111.173-8443"
+    type: vless
+    server: "196.198.111.173"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    client-fingerprint: "firefox"
+  - name: "vless-196.198.111.166-8443"
+    type: vless
+    server: "196.198.111.166"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+  - name: "vless-jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com-443"
+    type: vless
+    server: "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com"
+    port: 443
+    uuid: "8c77c9ba-92ee-4869-88b3-ab37a57631ac"
+    client-fingerprint: "chrome"
+  - name: "vless-46.247.41.18-443"
+    type: vless
+    server: "46.247.41.18"
+    port: 443
+    uuid: "81c91c05-179f-4b87-95ca-3306677fb310"
+    client-fingerprint: "firefox"
+  - name: "vless-data2.inboxlv.app-443"
+    type: vless
+    server: "data2.inboxlv.app"
+    port: 443
+    uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
+    client-fingerprint: "firefox"
+  - name: "vless-ru1.japancase.site-443"
+    type: vless
+    server: "ru1.japancase.site"
+    port: 443
+    uuid: "db80088c-32a1-4cb8-a907-0f3cb7844152"
+    client-fingerprint: "edge"
+  - name: "vless-789156.xyz-443"
+    type: vless
+    server: "789156.xyz"
+    port: 443
+    uuid: "5f11c240-89df-494c-9c81-8b619023bb58"
+    network: ws
+    ws-opts:
+      "path": "/fp=chromefp=chromesecurity=tls"
+      headers:
+        "Host": "789156.xyz"
+  - name: "ss-51.222.141.125-445-2"
+    type: ss
+    server: "51.222.141.125"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+  - name: "ss-51.79.85.185-8118-2"
+    type: ss
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+  - name: "ss-51.222.200.165-5000"
+    type: ss
+    server: "51.222.200.165"
+    port: 5000
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+  - name: "ss-51.222.155.32-5003-2"
+    type: ss
+    server: "51.222.155.32"
+    port: 5003
+    cipher: "aes-256-gcm"
+    password: "g5MeD6Ft3CWlJId"
+  - name: "ss-57.129.113.16-8388-2"
+    type: ss
+    server: "57.129.113.16"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "NcAXc0UZI6yQJE1p8QmOv8"
+  - name: "ss-213.202.208.199-7001-2"
+    type: ss
+    server: "213.202.208.199"
+    port: 7001
+    cipher: "aes-256-gcm"
+    password: "RexnBgU7EV5ADxG"
+  - name: "ss-213.176.92.148-40647-2"
+    type: ss
+    server: "213.176.92.148"
+    port: 40647
+    cipher: "aes-256-gcm"
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+  - name: "ss-172.99.189.142-19999-2"
+    type: ss
+    server: "172.99.189.142"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.175-19999-2"
+    type: ss
+    server: "167.17.64.175"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.22-19999-2"
+    type: ss
+    server: "167.17.64.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-142.202.51.22-19999-2"
+    type: ss
+    server: "142.202.51.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.114.120.221-19999-2"
+    type: ss
+    server: "38.114.120.221"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.81-19999-2"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.63-19999-2"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.99-19999-3"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.45-19999-3"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.27-19999-4"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.54-19999-4"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-185.164.175.81-19999-2"
+    type: ss
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-47.245.40.193-5555-2"
+    type: ss
+    server: "47.245.40.193"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-82.38.31.46-8080-2"
+    type: ss
+    server: "82.38.31.46"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-149.88.107.74-19999-2"
+    type: ss
+    server: "149.88.107.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-149.88.107.47-19999-2"
+    type: ss
+    server: "149.88.107.47"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-23.150.152.38-19999"
+    type: ss
+    server: "23.150.152.38"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-137.184.89.151-19999"
+    type: ss
+    server: "137.184.89.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.128.66.32-19999"
+    type: ss
+    server: "38.128.66.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-138.197.89.234-28960"
+    type: ss
+    server: "138.197.89.234"
+    port: 28960
+    cipher: "chacha20-ietf-poly1305"
+    password: "DZRy4Q3QH0jUGfKFl2jDCZ"
+  - name: "ss-202.50.253.18-19999-4"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "vmess-8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art-21583"
     type: vmess
     server: "8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art"
@@ -1102,18 +1876,6 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art"
-  - name: "vless-196.196.148.227-443"
-    type: vless
-    server: "196.196.148.227"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    client-fingerprint: "firefox"
-  - name: "vless-48.102.48.94-443"
-    type: vless
-    server: "48.102.48.94"
-    port: 443
-    uuid: "8c0676ea-ac9f-4de5-9c6f-b0de31e38704"
-    client-fingerprint: "chrome"
   - name: "vless-155.181.43.62-60702"
     type: vless
     server: "155.181.43.62"
@@ -1132,12 +1894,6 @@ proxies:
     port: 443
     uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
     client-fingerprint: "firefox"
-  - name: "vless-179.254.166.7-443"
-    type: vless
-    server: "179.254.166.7"
-    port: 443
-    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
-    client-fingerprint: "chrome"
   - name: "vless-46.29.251.47-443"
     type: vless
     server: "46.29.251.47"
@@ -1199,12 +1955,6 @@ proxies:
     port: 443
     uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
     client-fingerprint: "firefox"
-  - name: "vless-196.196.149.18-443"
-    type: vless
-    server: "196.196.149.18"
-    port: 443
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
-    client-fingerprint: "chrome"
   - name: "vless-e89a95t.es4.nodegate.club-443"
     type: vless
     server: "e89a95t.es4.nodegate.club"
@@ -1217,16 +1967,6 @@ proxies:
     port: 443
     uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
     client-fingerprint: "firefox"
-  - name: "vmess-47.244.120.197-36703"
-    type: vmess
-    server: "47.244.120.197"
-    port: 36703
-    uuid: "45b83519-9c4f-4052-a11b-02e017b636d4"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/arki"
   - name: "vmess-47.86.90.31-443"
     type: vmess
     server: "47.86.90.31"
@@ -1241,7 +1981,7 @@ proxies:
       "path": "/ws-vmess"
       headers:
         "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
-  - name: "vmess-47.244.120.197-23026"
+  - name: "vmess-47.244.120.197-23026-2"
     type: vmess
     server: "47.244.120.197"
     port: 23026
@@ -1305,12 +2045,6 @@ proxies:
     port: 443
     uuid: "498caca5-db82-4aa5-aae3-2461f3985365"
     client-fingerprint: "edge"
-  - name: "vless-81.17.154.38-443"
-    type: vless
-    server: "81.17.154.38"
-    port: 443
-    uuid: "8b068a65-22c3-47bc-9adf-177cb7b96b8d"
-    client-fingerprint: "firefox"
   - name: "vless-55661dt.nl9.hopnode.icu-443"
     type: vless
     server: "55661dt.nl9.hopnode.icu"
@@ -1369,16 +2103,6 @@ proxies:
     port: 443
     uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
     client-fingerprint: "firefox"
-  - name: "vless-cdn.plumstatic.com-443"
-    type: vless
-    server: "cdn.plumstatic.com"
-    port: 443
-    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
-    network: ws
-    ws-opts:
-      "path": "/wsfp=chrome"
-      headers:
-        "Host": "cdn.plumstatic.com"
   - name: "vless-ghosts-spasm.quick-cdn.net-443"
     type: vless
     server: "ghosts-spasm.quick-cdn.net"
@@ -1426,12 +2150,6 @@ proxies:
     uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
     alterId: 0
     cipher: "auto"
-  - name: "vless-196.196.149.34-443"
-    type: vless
-    server: "196.196.149.34"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    client-fingerprint: "qq"
   - name: "vless-172.96.192.167-8443"
     type: vless
     server: "172.96.192.167"
@@ -1445,63 +2163,362 @@ proxies:
     uuid: "d67ae4d2-5cbf-4a27-91a5-442495ba347b"
     alterId: 0
     cipher: "auto"
-  - name: "ss-47.254.149.216-443-2"
+  - name: "vless-63.189.233.45-39011"
+    type: vless
+    server: "63.189.233.45"
+    port: 39011
+    uuid: "eb4732c1-b7c4-4dae-8d6d-ca0237fcc831"
+    tls: true
+    servername: "63.189.233.45"
+    client-fingerprint: "chrome"
+  - name: "vless-gery.dimoby.ir-80"
+    type: vless
+    server: "gery.dimoby.ir"
+    port: 80
+    uuid: "3b91c6b2-d867-43ff-be4b-5d0fea797110"
+    network: ws
+    ws-opts:
+      "path": "/WEbSOCKLET"
+      headers:
+        "Host": "gery.dimoby.ir"
+  - name: "ss-89.127.4.161-443"
     type: ss
-    server: "47.254.149.216"
+    server: "89.127.4.161"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-  - name: "ss-202.50.253.63-19999-2"
+    password: "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+  - name: "vless-pub.plumstatic.com-443"
+    type: vless
+    server: "pub.plumstatic.com"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    tls: true
+    servername: "pub.plumstatic.com"
+    network: ws
+    ws-opts:
+      "path": "/ws"
+      headers:
+        "Host": "pub.plumstatic.com"
+    client-fingerprint: "chrome"
+  - name: "vmess-47.244.120.197-36703-2"
+    type: vmess
+    server: "47.244.120.197"
+    port: 36703
+    uuid: "45b83519-9c4f-4052-a11b-02e017b636d4"
+    alterId: 0
+    cipher: "none"
+    network: ws
+    ws-opts:
+      "path": "/arki"
+  - name: "vmess-47.244.120.197-23026-3"
+    type: vmess
+    server: "47.244.120.197"
+    port: 23026
+    uuid: "b9de1bc9-baa7-41ac-86f7-ccd59695cb21"
+    alterId: 0
+    cipher: "none"
+    network: ws
+    ws-opts:
+      "path": "/arki"
+      headers:
+        "Host": "47.244.120.197"
+  - name: "ss-202.50.253.27-19999-5"
     type: ss
-    server: "202.50.253.63"
+    server: "202.50.253.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.99-19999-2"
+  - name: "ss-202.50.253.99-19999-4"
     type: ss
     server: "202.50.253.99"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vless-168.113.143.80-443"
-    type: vless
-    server: "168.113.143.80"
-    port: 443
-    uuid: "d6f86ea2-e932-1b61-aa54-e5203d42c173"
-    client-fingerprint: "firefox"
+  - name: "ss-202.50.253.54-19999-5"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.90-19999-2"
+    type: ss
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-202.50.253.36-19999-2"
     type: ss
     server: "202.50.253.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vless-196.242.3.9-443"
-    type: vless
-    server: "196.242.3.9"
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    client-fingerprint: "chrome"
-  - name: "vless-94.185.83.38-443"
-    type: vless
-    server: "94.185.83.38"
-    port: 443
-    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
-    client-fingerprint: "chrome"
-  - name: "ss-47.254.171.1-443-2"
+  - name: "ss-202.50.253.45-19999-4"
     type: ss
-    server: "47.254.171.1"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-  - name: "ss-45.86.51.18-19999"
-    type: ss
-    server: "45.86.51.18"
+    server: "202.50.253.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-84.20.27.183-19999"
+  - name: "vmess-JP032006.ssgreen.org-443"
+    type: vmess
+    server: "JP032006.ssgreen.org"
+    port: 443
+    uuid: "d774e1a6-a606-4ca8-a9f5-ce311bb236e5"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "JP032006.ssgreen.org"
+  - name: "vmess-JP032011.ssgreen.org-443"
+    type: vmess
+    server: "JP032011.ssgreen.org"
+    port: 443
+    uuid: "901145de-ec56-4e5c-babd-44ab7a0b633d"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "JP032011.ssgreen.org"
+  - name: "trojan-3456f1.cloudflare.182682.xyz-443"
+    type: trojan
+    server: "3456f1.cloudflare.182682.xyz"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+  - name: "vless-31.57.211.76-8443"
+    type: vless
+    server: "31.57.211.76"
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    client-fingerprint: "firefox"
+  - name: "vmess-US122207.ssgreen.org-443"
+    type: vmess
+    server: "US122207.ssgreen.org"
+    port: 443
+    uuid: "003819b5-4c28-42df-a60a-e203f73e7e17"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US122207.ssgreen.org"
+  - name: "vmess-US032023.ssgreen.org-443"
+    type: vmess
+    server: "US032023.ssgreen.org"
+    port: 443
+    uuid: "de1de8a8-9aaa-466c-b2bd-a5d83196f026"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032023.ssgreen.org"
+  - name: "vmess-US032014.ssgreen.org-443"
+    type: vmess
+    server: "US032014.ssgreen.org"
+    port: 443
+    uuid: "88181a86-1e7d-4103-92f1-7cf459227712"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032014.ssgreen.org"
+  - name: "vmess-US122209.ssgreen.org-443"
+    type: vmess
+    server: "US122209.ssgreen.org"
+    port: 443
+    uuid: "30308a78-af50-41e5-a26f-3da758a8a72f"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US122209.ssgreen.org"
+  - name: "vmess-US032024.ssgreen.org-443"
+    type: vmess
+    server: "US032024.ssgreen.org"
+    port: 443
+    uuid: "9465821e-3544-4a52-bade-887e5ea5d063"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032024.ssgreen.org"
+  - name: "vmess-US032018.ssgreen.org-443"
+    type: vmess
+    server: "US032018.ssgreen.org"
+    port: 443
+    uuid: "3fe157eb-6a03-4046-9ce3-3a303cb7c7c9"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032018.ssgreen.org"
+  - name: "vmess-US032022.ssgreen.org-443"
+    type: vmess
+    server: "US032022.ssgreen.org"
+    port: 443
+    uuid: "a7313b7d-b1d9-4f5b-a212-4fa48a9a2394"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032022.ssgreen.org"
+  - name: "vless-adheres-scruple.quick-cdn.net-443"
+    type: vless
+    server: "adheres-scruple.quick-cdn.net"
+    port: 443
+    uuid: "172db2f1-9180-4e5b-b1f5-0dfd0a05d496"
+    tls: true
+    servername: "adheres-scruple.quick-cdn.net"
+    network: ws
+    ws-opts:
+      "path": "/ws"
+      headers:
+        "Host": "adheres-scruple.quick-cdn.net"
+    client-fingerprint: "chrome"
+  - name: "vmess-172.245.106.236-52080-2"
+    type: vmess
+    server: "172.245.106.236"
+    port: 52080
+    uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    alterId: 0
+    cipher: "none"
+  - name: "vmess-US032022.ssgreen.org-443-2"
+    type: vmess
+    server: "US032022.ssgreen.org"
+    port: 443
+    uuid: "0ce448f4-f43f-4d73-adc3-6ed72fc2b4df"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032022.ssgreen.org"
+  - name: "vless-104.27.109.16-443"
+    type: vless
+    server: "104.27.109.16"
+    port: 443
+    uuid: "67ab86b7-69fb-41bf-8967-290cbd08f0ac"
+    tls: true
+    servername: "jLDmwA9CfRug7b03Cr1vs.paGes.DEV"
+    network: ws
+    ws-opts:
+      "path": "/vl/43gYvFJEPmUtPFSZ?ed=2560"
+      headers:
+        "Host": "jldmwa9cfrug7b03cr1vs.pages.dev"
+    client-fingerprint: "chrome"
+  - name: "vmess-172.245.106.236-23567-2"
+    type: vmess
+    server: "172.245.106.236"
+    port: 23567
+    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
+    alterId: 0
+    cipher: "none"
+  - name: "vmess-US032019.ssgreen.org-443"
+    type: vmess
+    server: "US032019.ssgreen.org"
+    port: 443
+    uuid: "92633f33-ccb6-4eba-a277-ff95d04027cb"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032019.ssgreen.org"
+  - name: "vmess-US122206.ssgreen.org-443"
+    type: vmess
+    server: "US122206.ssgreen.org"
+    port: 443
+    uuid: "eac8a821-f188-4441-bc1c-f01f6be860b0"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US122206.ssgreen.org"
+  - name: "vmess-US032021.ssgreen.org-443"
+    type: vmess
+    server: "US032021.ssgreen.org"
+    port: 443
+    uuid: "918206e7-0429-423a-b36d-6154fb801761"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032021.ssgreen.org"
+  - name: "vmess-US032017.ssgreen.org-443"
+    type: vmess
+    server: "US032017.ssgreen.org"
+    port: 443
+    uuid: "5d43d3cc-044f-448c-b570-618193b17c96"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US032017.ssgreen.org"
+  - name: "vmess-US122201.ssgreen.org-443"
+    type: vmess
+    server: "US122201.ssgreen.org"
+    port: 443
+    uuid: "caf59ea6-b5a1-4881-88e7-d268b6762324"
+    alterId: 0
+    cipher: "none"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wes"
+      headers:
+        "Host": "US122201.ssgreen.org"
+  - name: "vless-eu124.cdn77.icu-20084"
+    type: vless
+    server: "eu124.cdn77.icu"
+    port: 20084
+    uuid: "1c5bd7a5-319e-47fa-9454-e60e6acb8f39"
+    client-fingerprint: "firefox"
+  - name: "ss-185.230.230.18-19999"
     type: ss
-    server: "84.20.27.183"
+    server: "185.230.230.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-45.86.51.18-19999"
+    type: ss
+    server: "45.86.51.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1511,27 +2528,9 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-193.151.160.18-19999"
+  - name: "ss-84.20.27.183-19999"
     type: ss
-    server: "193.151.160.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-137.184.89.151-19999-2"
-    type: ss
-    server: "137.184.89.151"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-95.215.201.18-19999"
-    type: ss
-    server: "95.215.201.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.241.19.29-19999-2"
-    type: ss
-    server: "151.241.19.29"
+    server: "84.20.27.183"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1541,357 +2540,9 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.186-8080"
+  - name: "ss-193.151.160.18-19999"
     type: ss
-    server: "82.38.31.186"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-193.29.139.147-8080"
-    type: ss
-    server: "193.29.139.147"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.72-19999-2"
-    type: ss
-    server: "202.50.253.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.241.19.36-19999-2"
-    type: ss
-    server: "151.241.19.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.214-8080"
-    type: ss
-    server: "82.38.31.214"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.45-19999-2"
-    type: ss
-    server: "202.50.253.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.203-8080"
-    type: ss
-    server: "82.38.31.203"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.187-8080"
-    type: ss
-    server: "82.38.31.187"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.63-19999-3"
-    type: ss
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.212-8080"
-    type: ss
-    server: "82.38.31.212"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.216-8080"
-    type: ss
-    server: "82.38.31.216"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-193.29.139.223-8080"
-    type: ss
-    server: "193.29.139.223"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.180-8080"
-    type: ss
-    server: "82.38.31.180"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.179-8080"
-    type: ss
-    server: "82.38.31.179"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.192-8080"
-    type: ss
-    server: "82.38.31.192"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.189-8080"
-    type: ss
-    server: "82.38.31.189"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-185.230.230.18-19999"
-    type: ss
-    server: "185.230.230.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.217-8080"
-    type: ss
-    server: "82.38.31.217"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.181-8080"
-    type: ss
-    server: "82.38.31.181"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.99-19999-3"
-    type: ss
-    server: "202.50.253.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.202-8080"
-    type: ss
-    server: "82.38.31.202"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-185.176.206.9-19999-2"
-    type: ss
-    server: "185.176.206.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.88.63.99-19999"
-    type: ss
-    server: "167.88.63.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.210-8080"
-    type: ss
-    server: "82.38.31.210"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.213-8080"
-    type: ss
-    server: "82.38.31.213"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.205-8080"
-    type: ss
-    server: "82.38.31.205"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-172.111.36.123-19999"
-    type: ss
-    server: "172.111.36.123"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.191-8080"
-    type: ss
-    server: "82.38.31.191"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.81-19999-2"
-    type: ss
-    server: "202.50.253.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.18-19999-2"
-    type: ss
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.54-19999-2"
-    type: ss
-    server: "202.50.253.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-185.164.175.81-19999-2"
-    type: ss
-    server: "185.164.175.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-202.50.253.36-19999-3"
-    type: ss
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.190-8080"
-    type: ss
-    server: "82.38.31.190"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-38.121.43.231-19999"
-    type: ss
-    server: "38.121.43.231"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-193.29.139.168-8080"
-    type: ss
-    server: "193.29.139.168"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "QCXDxuDlTTMD7jtgHUjIoj"
-  - name: "ss-82.38.31.184-8080"
-    type: ss
-    server: "82.38.31.184"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-202.50.253.27-19999-2"
-    type: ss
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.193-8080"
-    type: ss
-    server: "82.38.31.193"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-193.29.139.198-8080"
-    type: ss
-    server: "193.29.139.198"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-109.201.152.181-443"
-    type: ss
-    server: "109.201.152.181"
-    port: 443
-    cipher: "aes-128-cfb"
-    password: "shadowsocks"
-  - name: "ss-202.50.253.90-19999-2"
-    type: ss
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.194-8080"
-    type: ss
-    server: "82.38.31.194"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.207-8080"
-    type: ss
-    server: "82.38.31.207"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-38.22.17.129-19999"
-    type: ss
-    server: "38.22.17.129"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.40.57.138-19999"
-    type: ss
-    server: "149.40.57.138"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-186.190.215.251-19999-2"
-    type: ss
-    server: "186.190.215.251"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-169.197.142.68-19999"
-    type: ss
-    server: "169.197.142.68"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.22.17.219-19999"
-    type: ss
-    server: "38.22.17.219"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.121.43.18-19999"
-    type: ss
-    server: "38.121.43.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.128.66.32-19999-2"
-    type: ss
-    server: "38.128.66.32"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-216.106.178.169-19999"
-    type: ss
-    server: "216.106.178.169"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-172.99.189.142-19999-2"
-    type: ss
-    server: "172.99.189.142"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.206-8080"
-    type: ss
-    server: "82.38.31.206"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.110.60.9-19999-2"
-    type: ss
-    server: "82.110.60.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.208-8080"
-    type: ss
-    server: "82.38.31.208"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-173.244.56.9-443"
-    type: ss
-    server: "173.244.56.9"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "ss-149.40.57.134-19999"
-    type: ss
-    server: "149.40.57.134"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.91.100.39-19999"
-    type: ss
-    server: "38.91.100.39"
+    server: "193.151.160.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1901,21 +2552,15 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.91.107.188-19999"
+  - name: "ss-38.22.17.129-19999"
     type: ss
-    server: "38.91.107.188"
+    server: "38.22.17.129"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.107.74-19999-2"
+  - name: "ss-169.197.142.68-19999"
     type: ss
-    server: "149.88.107.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-162.251.62.31-19999"
-    type: ss
-    server: "162.251.62.31"
+    server: "169.197.142.68"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1925,9 +2570,321 @@ proxies:
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "ss-172.111.38.72-19999"
+  - name: "ss-172.111.36.123-19999"
     type: ss
-    server: "172.111.38.72"
+    server: "172.111.36.123"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.241.19.36-19999-2"
+    type: ss
+    server: "151.241.19.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-185.176.206.9-19999-2"
+    type: ss
+    server: "185.176.206.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.121.43.231-19999"
+    type: ss
+    server: "38.121.43.231"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.88.63.99-19999"
+    type: ss
+    server: "167.88.63.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-173.244.56.9-443"
+    type: ss
+    server: "173.244.56.9"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "ss-216.106.178.169-19999"
+    type: ss
+    server: "216.106.178.169"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.212-8080"
+    type: ss
+    server: "82.38.31.212"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-151.241.19.29-19999-2"
+    type: ss
+    server: "151.241.19.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.180-8080"
+    type: ss
+    server: "82.38.31.180"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-149.40.57.138-19999"
+    type: ss
+    server: "149.40.57.138"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.205-8080"
+    type: ss
+    server: "82.38.31.205"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-185.164.175.81-19999-3"
+    type: ss
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-193.29.139.168-8080"
+    type: ss
+    server: "193.29.139.168"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "QCXDxuDlTTMD7jtgHUjIoj"
+  - name: "ss-82.38.31.213-8080"
+    type: ss
+    server: "82.38.31.213"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.203-8080"
+    type: ss
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.186-8080"
+    type: ss
+    server: "82.38.31.186"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-38.121.43.18-19999"
+    type: ss
+    server: "38.121.43.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.217-8080"
+    type: ss
+    server: "82.38.31.217"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.194-8080"
+    type: ss
+    server: "82.38.31.194"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-193.29.139.198-8080"
+    type: ss
+    server: "193.29.139.198"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-149.40.57.134-19999"
+    type: ss
+    server: "149.40.57.134"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-109.201.152.181-443"
+    type: ss
+    server: "109.201.152.181"
+    port: 443
+    cipher: "aes-128-cfb"
+    password: "shadowsocks"
+  - name: "ss-202.50.253.63-19999-3"
+    type: ss
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.45-19999-5"
+    type: ss
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-149.88.107.74-19999-3"
+    type: ss
+    server: "149.88.107.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.18-19999-5"
+    type: ss
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.208-8080"
+    type: ss
+    server: "82.38.31.208"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-202.50.253.54-19999-6"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.128.66.32-19999-2"
+    type: ss
+    server: "38.128.66.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.81-19999-3"
+    type: ss
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.216-8080"
+    type: ss
+    server: "82.38.31.216"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.187-8080"
+    type: ss
+    server: "82.38.31.187"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.184-8080"
+    type: ss
+    server: "82.38.31.184"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.210-8080"
+    type: ss
+    server: "82.38.31.210"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-38.91.107.188-19999-2"
+    type: ss
+    server: "38.91.107.188"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.27-19999-6"
+    type: ss
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.72-19999-3"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-95.215.201.18-19999"
+    type: ss
+    server: "95.215.201.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.99-19999-5"
+    type: ss
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-202.50.253.36-19999-3"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.206-8080"
+    type: ss
+    server: "82.38.31.206"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.202-8080"
+    type: ss
+    server: "82.38.31.202"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.179-8080"
+    type: ss
+    server: "82.38.31.179"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-193.29.139.223-8080"
+    type: ss
+    server: "193.29.139.223"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.190-8080"
+    type: ss
+    server: "82.38.31.190"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.110.60.9-19999-2"
+    type: ss
+    server: "82.110.60.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.214-8080"
+    type: ss
+    server: "82.38.31.214"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-202.50.253.90-19999-3"
+    type: ss
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.189-8080"
+    type: ss
+    server: "82.38.31.189"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.181-8080-2"
+    type: ss
+    server: "82.38.31.181"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.207-8080"
+    type: ss
+    server: "82.38.31.207"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-38.22.17.219-19999"
+    type: ss
+    server: "38.22.17.219"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1937,51 +2894,69 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-138.199.55.243-19999-2"
+  - name: "ss-82.38.31.192-8080"
     type: ss
-    server: "138.199.55.243"
+    server: "82.38.31.192"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-186.190.215.251-19999-2"
+    type: ss
+    server: "186.190.215.251"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.109.228.110-19999-2"
+  - name: "ss-193.29.139.147-8080"
     type: ss
-    server: "38.109.228.110"
+    server: "193.29.139.147"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-162.251.62.31-19999"
+    type: ss
+    server: "162.251.62.31"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.22-19999-2"
+  - name: "ss-38.91.100.39-19999"
+    type: ss
+    server: "38.91.100.39"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.193-8080"
+    type: ss
+    server: "82.38.31.193"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-172.111.38.72-19999"
+    type: ss
+    server: "172.111.38.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.191-8080"
+    type: ss
+    server: "82.38.31.191"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-23.162.152.22-19999-2"
+    type: ss
+    server: "23.162.152.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.22-19999-3"
     type: ss
     server: "167.17.64.22"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.106.73-19999"
+  - name: "ss-172.99.189.142-19999-3"
     type: ss
-    server: "149.88.106.73"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.107.47-19999-2"
-    type: ss
-    server: "149.88.107.47"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-108.181.121.170-443-2"
-    type: ss
-    server: "108.181.121.170"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "qItG8SueYQcP"
-  - name: "ss-23.166.88.127-19999-2"
-    type: ss
-    server: "23.166.88.127"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-23.162.152.22-19999-2"
-    type: ss
-    server: "23.162.152.22"
+    server: "172.99.189.142"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1991,66 +2966,48 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.46-8080-2"
+  - name: "ss-149.88.106.73-19999"
     type: ss
-    server: "82.38.31.46"
+    server: "149.88.106.73"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-149.88.107.47-19999-3"
+    type: ss
+    server: "149.88.107.47"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-142.202.51.22-19999-3"
+    type: ss
+    server: "142.202.51.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-138.199.55.243-19999-2"
+    type: ss
+    server: "138.199.55.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-137.184.174.93-8080"
+    type: ss
+    server: "137.184.174.93"
     port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.48-8080"
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+  - name: "ss-38.109.228.110-19999-2"
     type: ss
-    server: "82.38.31.48"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.62-8080"
+    server: "38.109.228.110"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-198.244.202.215-19999-2"
     type: ss
-    server: "82.38.31.62"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.47-8080"
-    type: ss
-    server: "82.38.31.47"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.49-8080"
-    type: ss
-    server: "82.38.31.49"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.162-443-2"
-    type: ss
-    server: "82.38.31.162"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.61-8080"
-    type: ss
-    server: "82.38.31.61"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.35-8080"
-    type: ss
-    server: "82.38.31.35"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-178.83.185.156-8080"
-    type: ss
-    server: "178.83.185.156"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.66-8080"
-    type: ss
-    server: "82.38.31.66"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    server: "198.244.202.215"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-149.40.57.133-19999"
     type: ss
     server: "149.40.57.133"
@@ -2063,265 +3020,315 @@ proxies:
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
-  - name: "ss-198.244.202.215-19999-2"
+  - name: "ss-108.181.121.170-443-2"
     type: ss
-    server: "198.244.202.215"
+    server: "108.181.121.170"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+  - name: "ss-38.114.120.221-19999-3"
+    type: ss
+    server: "38.114.120.221"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.49-8080"
+    type: ss
+    server: "82.38.31.49"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
   - name: "ss-167.17.64.27-19999-2"
     type: ss
     server: "167.17.64.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.175-19999-2"
+  - name: "ss-82.38.31.162-443-2"
     type: ss
-    server: "167.17.64.175"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.114.120.221-19999-2"
-    type: ss
-    server: "38.114.120.221"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-102.37.156.224-443-2"
-    type: ss
-    server: "102.37.156.224"
+    server: "82.38.31.162"
     port: 443
     cipher: "chacha20-ietf-poly1305"
-    password: "aduB9HGxQHjA2SBMRjkHX6"
-  - name: "ss-102.133.165.160-16233-2"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.66-8080"
     type: ss
-    server: "102.133.165.160"
-    port: 16233
+    server: "82.38.31.66"
+    port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.46-8080-3"
+    type: ss
+    server: "82.38.31.46"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-178.83.185.156-8080"
+    type: ss
+    server: "178.83.185.156"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
   - name: "ss-198.244.201.129-19999-2"
     type: ss
     server: "198.244.201.129"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-47.254.200.156-443"
+  - name: "ss-82.38.31.61-8080"
     type: ss
-    server: "47.254.200.156"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
-  - name: "ss-15.204.247.244-443"
-    type: ss
-    server: "15.204.247.244"
-    port: 443
-    cipher: "aes-256-gcm"
-    password: "pKEW8JPByTVTLtM"
-  - name: "ss-82.38.31.218-8080"
-    type: ss
-    server: "82.38.31.218"
+    server: "82.38.31.61"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-15.204.233.41-8882"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.48-8080"
     type: ss
-    server: "15.204.233.41"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-  - name: "ss-51.222.12.127-445-2"
+    server: "82.38.31.48"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.35-8080"
     type: ss
-    server: "51.222.12.127"
-    port: 445
+    server: "82.38.31.35"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-82.38.31.62-8080"
+    type: ss
+    server: "82.38.31.62"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-167.17.64.175-19999-3"
+    type: ss
+    server: "167.17.64.175"
+    port: 19999
     cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.38.31.47-8080"
+    type: ss
+    server: "82.38.31.47"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+  - name: "ss-137.184.89.151-19999-2"
+    type: ss
+    server: "137.184.89.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-23.166.88.127-19999-2"
+    type: ss
+    server: "23.166.88.127"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-102.133.165.160-16233-2"
+    type: ss
+    server: "102.133.165.160"
+    port: 16233
+    cipher: "chacha20-ietf-poly1305"
+    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+  - name: "ss-102.37.156.224-443-2"
+    type: ss
+    server: "102.37.156.224"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "aduB9HGxQHjA2SBMRjkHX6"
   - name: "ss-51.222.136.236-8882-2"
     type: ss
     server: "51.222.136.236"
     port: 8882
     cipher: "aes-256-gcm"
     password: "kDWvXYZoTBcGkC4"
-  - name: "vmess-168.110.63.247-8081"
+  - name: "ss-15.204.247.244-443"
+    type: ss
+    server: "15.204.247.244"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "pKEW8JPByTVTLtM"
+  - name: "vmess-132.145.80.230-80"
     type: vmess
-    server: "168.110.63.247"
-    port: 8081
-    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
     alterId: 0
     cipher: "auto"
     network: ws
     ws-opts:
-      "path": "/vless"
-  - name: "ss-51.222.141.125-445-2"
+      "path": "/cctv13.m3u8"
+      headers:
+        "Host": "kr02.a0a.xyz"
+  - name: "ss-15.204.233.41-8882"
     type: ss
-    server: "51.222.141.125"
-    port: 445
-    cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
-  - name: "ss-15.204.246.108-8881"
-    type: ss
-    server: "15.204.246.108"
-    port: 8881
+    server: "15.204.233.41"
+    port: 8882
     cipher: "aes-256-gcm"
     password: "kDWvXYZoTBcGkC4"
-  - name: "ss-15.204.246.132-7307"
-    type: ss
-    server: "15.204.246.132"
-    port: 7307
-    cipher: "aes-256-gcm"
-    password: "FoOiGlkAA9yPEGP"
-  - name: "ss-142.202.51.22-19999-2"
-    type: ss
-    server: "142.202.51.22"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-152.53.1.57-8388-2"
-    type: ss
-    server: "152.53.1.57"
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-  - name: "ss-15.204.247.206-4444"
-    type: ss
-    server: "15.204.247.206"
-    port: 4444
-    cipher: "aes-256-gcm"
-    password: "pKEW8JPByTVTLtM"
-  - name: "ss-146.70.61.37-8080"
-    type: ss
-    server: "146.70.61.37"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-  - name: "ss-51.222.155.113-5601-2"
-    type: ss
-    server: "51.222.155.113"
-    port: 5601
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
-  - name: "ss-82.38.31.178-8080"
-    type: ss
-    server: "82.38.31.178"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-5.188.181.201-9001"
-    type: ss
-    server: "5.188.181.201"
-    port: 9001
-    cipher: "aes-256-cfb"
-    password: "UkXRsXvR6buDMG2Y"
-  - name: "ss-51.79.85.185-8118-2"
-    type: ss
-    server: "51.79.85.185"
-    port: 8118
-    cipher: "aes-256-gcm"
-    password: "cdBIDV42DCwnfIN"
-  - name: "ss-198.98.53.130-443"
-    type: ss
-    server: "198.98.53.130"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "eDfN7SODQceIOmIAbtJJtK"
-  - name: "ss-5.188.181.201-9040"
-    type: ss
-    server: "5.188.181.201"
-    port: 9040
-    cipher: "aes-256-cfb"
-    password: "p9z5BVADH2YFs3MN"
-  - name: "ss-5.188.181.201-9019"
-    type: ss
-    server: "5.188.181.201"
-    port: 9019
-    cipher: "aes-256-cfb"
-    password: "GA9KzeEgvfxNrgmM"
-  - name: "ss-82.38.31.176-8080"
-    type: ss
-    server: "82.38.31.176"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-5.188.181.201-9037"
-    type: ss
-    server: "5.188.181.201"
-    port: 9037
-    cipher: "aes-256-cfb"
-    password: "TN2YqghxeFDKZfLU"
-  - name: "ss-5.188.181.201-9030"
-    type: ss
-    server: "5.188.181.201"
-    port: 9030
-    cipher: "aes-256-cfb"
-    password: "GeregetR8cvQHzYr"
-  - name: "ss-168.138.205.100-53758"
-    type: ss
-    server: "168.138.205.100"
-    port: 53758
-    cipher: "aes-128-gcm"
-    password: "Bwlqh7GcFB"
-  - name: "ss-57.129.113.16-8388-2"
-    type: ss
-    server: "57.129.113.16"
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "NcAXc0UZI6yQJE1p8QmOv8"
-  - name: "ss-5.188.181.201-9027"
-    type: ss
-    server: "5.188.181.201"
-    port: 9027
-    cipher: "aes-256-cfb"
-    password: "EXN3S3eQpjE7EJu8"
-  - name: "ss-5.188.181.201-9029"
-    type: ss
-    server: "5.188.181.201"
-    port: 9029
-    cipher: "aes-256-cfb"
-    password: "dU3DSNS8wYPXzEKw"
-  - name: "ss-5.188.181.201-9054"
-    type: ss
-    server: "5.188.181.201"
-    port: 9054
-    cipher: "aes-256-cfb"
-    password: "VcFuyXvND2yQWSFY"
   - name: "ss-jpa.123069.xyz-53758"
     type: ss
     server: "jpa.123069.xyz"
     port: 53758
     cipher: "aes-128-gcm"
     password: "Bwlqh7GcFB"
+  - name: "ss-15.204.246.132-7307"
+    type: ss
+    server: "15.204.246.132"
+    port: 7307
+    cipher: "aes-256-gcm"
+    password: "FoOiGlkAA9yPEGP"
+  - name: "ss-15.204.246.108-8881"
+    type: ss
+    server: "15.204.246.108"
+    port: 8881
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+  - name: "ss-51.222.141.125-445-3"
+    type: ss
+    server: "51.222.141.125"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+  - name: "ss-152.53.1.57-8388-2"
+    type: ss
+    server: "152.53.1.57"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+  - name: "ss-168.138.205.100-53758"
+    type: ss
+    server: "168.138.205.100"
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
+  - name: "ss-51.79.49.116-8882-2"
+    type: ss
+    server: "51.79.49.116"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+  - name: "ss-82.38.31.218-8080"
+    type: ss
+    server: "82.38.31.218"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-15.204.247.124-2375"
+    type: ss
+    server: "15.204.247.124"
+    port: 2375
+    cipher: "aes-256-gcm"
+    password: "faBAoD54k87UJG7"
+  - name: "ss-5.188.181.201-9054"
+    type: ss
+    server: "5.188.181.201"
+    port: 9054
+    cipher: "aes-256-cfb"
+    password: "VcFuyXvND2yQWSFY"
+  - name: "ss-82.38.31.176-8080"
+    type: ss
+    server: "82.38.31.176"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-5.188.181.201-9019"
+    type: ss
+    server: "5.188.181.201"
+    port: 9019
+    cipher: "aes-256-cfb"
+    password: "GA9KzeEgvfxNrgmM"
+  - name: "ss-5.188.181.201-9037"
+    type: ss
+    server: "5.188.181.201"
+    port: 9037
+    cipher: "aes-256-cfb"
+    password: "TN2YqghxeFDKZfLU"
   - name: "ss-79.127.184.104-19999-2"
     type: ss
     server: "79.127.184.104"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-5.188.181.201-9042"
+  - name: "ss-5.188.181.201-9001"
     type: ss
     server: "5.188.181.201"
-    port: 9042
+    port: 9001
     cipher: "aes-256-cfb"
-    password: "S7KwUu7yBy58S3Ga"
-  - name: "ss-23.230.52.119-42878-2"
+    password: "UkXRsXvR6buDMG2Y"
+  - name: "ss-5.188.181.201-9014"
     type: ss
-    server: "23.230.52.119"
-    port: 42878
-    cipher: "chacha20-ietf-poly1305"
-    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
-  - name: "ss-213.176.92.148-40647-2"
-    type: ss
-    server: "213.176.92.148"
-    port: 40647
-    cipher: "aes-256-gcm"
-    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    server: "5.188.181.201"
+    port: 9014
+    cipher: "aes-256-cfb"
+    password: "KnJGad3FqTvjqbaX"
   - name: "ss-84.247.155.196-80-2"
     type: ss
     server: "84.247.155.196"
     port: 80
     cipher: "aes-256-gcm"
     password: "3eOFeNssde7PYYMv"
-  - name: "ss-141.98.101.182-443"
+  - name: "ss-82.38.31.219-8080"
     type: ss
-    server: "141.98.101.182"
+    server: "82.38.31.219"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-5.188.181.201-9030"
+    type: ss
+    server: "5.188.181.201"
+    port: 9030
+    cipher: "aes-256-cfb"
+    password: "GeregetR8cvQHzYr"
+  - name: "ss-84.247.155.196-443"
+    type: ss
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+  - name: "ss-5.188.181.201-9029"
+    type: ss
+    server: "5.188.181.201"
+    port: 9029
+    cipher: "aes-256-cfb"
+    password: "dU3DSNS8wYPXzEKw"
+  - name: "ss-198.98.53.130-443"
+    type: ss
+    server: "198.98.53.130"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "eDfN7SODQceIOmIAbtJJtK"
+  - name: "ss-82.38.31.199-8080"
+    type: ss
+    server: "82.38.31.199"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-51.79.85.185-8118-3"
+    type: ss
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+  - name: "ss-15.204.247.206-4444"
+    type: ss
+    server: "15.204.247.206"
+    port: 4444
+    cipher: "aes-256-gcm"
+    password: "pKEW8JPByTVTLtM"
+  - name: "ss-213.176.92.148-40647-3"
+    type: ss
+    server: "213.176.92.148"
+    port: 40647
+    cipher: "aes-256-gcm"
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+  - name: "ss-130.49.189.158-43558-2"
+    type: ss
+    server: "130.49.189.158"
+    port: 43558
+    cipher: "chacha20-ietf-poly1305"
+    password: "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+  - name: "ss-141.98.101.181-443-2"
+    type: ss
+    server: "141.98.101.181"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
@@ -2337,28 +3344,18 @@ proxies:
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "vmess-47.244.120.197-44867-2"
-    type: vmess
-    server: "47.244.120.197"
-    port: 44867
-    uuid: "845e6b08-2919-4290-ade0-5dc7dcea59ca"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/arki?ed=2048"
-  - name: "ss-84.247.155.196-443"
+  - name: "ss-141.98.101.182-443"
     type: ss
-    server: "84.247.155.196"
-    port: 443
-    cipher: "aes-256-gcm"
-    password: "3eOFeNssde7PYYMv"
-  - name: "ss-141.98.101.181-443-2"
-    type: ss
-    server: "141.98.101.181"
+    server: "141.98.101.182"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
+  - name: "ss-23.230.52.119-42878-2"
+    type: ss
+    server: "23.230.52.119"
+    port: 42878
+    cipher: "chacha20-ietf-poly1305"
+    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
   - name: "ss-211.233.33.228-8388-2"
     type: ss
     server: "211.233.33.228"
@@ -2375,18 +3372,22 @@ proxies:
     network: ws
     ws-opts:
       "path": "/"
-  - name: "ss-82.38.31.199-8080"
+  - name: "vmess-168.110.63.247-8081"
+    type: vmess
+    server: "168.110.63.247"
+    port: 8081
+    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      "path": "/"
+  - name: "ss-146.70.61.37-8080"
     type: ss
-    server: "82.38.31.199"
+    server: "146.70.61.37"
     port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-5.188.181.201-9014"
-    type: ss
-    server: "5.188.181.201"
-    port: 9014
-    cipher: "aes-256-cfb"
-    password: "KnJGad3FqTvjqbaX"
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
   - name: "ss-5.188.181.201-9025"
     type: ss
     server: "5.188.181.201"
@@ -2399,30 +3400,36 @@ proxies:
     port: 9005
     cipher: "aes-256-cfb"
     password: "ZET59LF6DvCC8KVt"
-  - name: "ss-82.38.31.219-8080"
+  - name: "ss-5.188.181.201-9027"
     type: ss
-    server: "82.38.31.219"
+    server: "5.188.181.201"
+    port: 9027
+    cipher: "aes-256-cfb"
+    password: "EXN3S3eQpjE7EJu8"
+  - name: "ss-57.129.113.16-8388-3"
+    type: ss
+    server: "57.129.113.16"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "NcAXc0UZI6yQJE1p8QmOv8"
+  - name: "ss-82.38.31.178-8080"
+    type: ss
+    server: "82.38.31.178"
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-130.49.189.158-43558-2"
-    type: ss
-    server: "130.49.189.158"
-    port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-  - name: "ss-137.184.174.93-8080"
-    type: ss
-    server: "137.184.174.93"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
   - name: "ss-5.188.181.201-9041"
     type: ss
     server: "5.188.181.201"
     port: 9041
     cipher: "aes-256-cfb"
     password: "U6qnYRhfyDmn8sgn"
+  - name: "ss-5.188.181.201-9031"
+    type: ss
+    server: "5.188.181.201"
+    port: 9031
+    cipher: "aes-256-cfb"
+    password: "BwcAUZk8hUFAkDGN"
   - name: "ss-5.188.181.201-9011"
     type: ss
     server: "5.188.181.201"
@@ -2435,17 +3442,6 @@ proxies:
     port: 7001
     cipher: "aes-256-gcm"
     password: "RexnBgU7EV5ADxG"
-  - name: "vmess-188.114.99.11-443"
-    type: vmess
-    server: "188.114.99.11"
-    port: 443
-    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/"
   - name: "vmess-Shopify.com-2086"
     type: vmess
     server: "Shopify.com"
@@ -2471,16 +3467,6 @@ proxies:
       "path": "/ECTCJ0DF"
       headers:
         "Host": "lg1.trump2023.us"
-  - name: "vmess-152.67.8.205-80"
-    type: vmess
-    server: "152.67.8.205"
-    port: 80
-    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/"
   - name: "vmess-203.30.190.190-443"
     type: vmess
     server: "203.30.190.190"
@@ -2507,12 +3493,67 @@ proxies:
       "path": "/ECTCJ0DF"
       headers:
         "Host": "lg1.trump2023.us"
-  - name: "ss-51.79.49.116-8882-2"
+  - name: "vmess-188.114.99.11-443"
+    type: vmess
+    server: "188.114.99.11"
+    port: 443
+    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/"
+  - name: "ss-5.188.181.201-9040"
     type: ss
-    server: "51.79.49.116"
-    port: 8882
+    server: "5.188.181.201"
+    port: 9040
+    cipher: "aes-256-cfb"
+    password: "p9z5BVADH2YFs3MN"
+  - name: "ss-51.222.12.127-445-2"
+    type: ss
+    server: "51.222.12.127"
+    port: 445
     cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
+    password: "zDNVedRFPQexG9v"
+  - name: "vmess-198.41.200.200-443"
+    type: vmess
+    server: "198.41.200.200"
+    port: 443
+    uuid: "beea3e84-d0ca-4a2e-acd3-d175ee431ec5"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/dwujvws"
+      headers:
+        "Host": "guil.tk"
+  - name: "vmess-185.215.235.21-80"
+    type: vmess
+    server: "185.215.235.21"
+    port: 80
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      "path": "/graphql"
+      headers:
+        "Host": "koochehpas.com"
+  - name: "vmess-172.64.154.222-443"
+    type: vmess
+    server: "172.64.154.222"
+    port: 443
+    uuid: "fcfaec91-6096-44d8-956c-7868d9e874b1"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/ray"
+      headers:
+        "Host": "lg1.cfcdn1.xyz"
   - name: "vmess-avgobeat.org-443"
     type: vmess
     server: "avgobeat.org"
@@ -2554,44 +3595,6 @@ proxies:
       "path": "/"
       headers:
         "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
-  - name: "vmess-198.41.200.200-443"
-    type: vmess
-    server: "198.41.200.200"
-    port: 443
-    uuid: "beea3e84-d0ca-4a2e-acd3-d175ee431ec5"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/dwujvws"
-      headers:
-        "Host": "guil.tk"
-  - name: "vmess-185.215.235.21-80"
-    type: vmess
-    server: "185.215.235.21"
-    port: 80
-    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/graphql"
-      headers:
-        "Host": "koochehpas.com"
-  - name: "vmess-172.64.154.222-443"
-    type: vmess
-    server: "172.64.154.222"
-    port: 443
-    uuid: "fcfaec91-6096-44d8-956c-7868d9e874b1"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/ray"
-      headers:
-        "Host": "lg1.cfcdn1.xyz"
   - name: "vmess-141.101.115.136-443"
     type: vmess
     server: "141.101.115.136"
@@ -2618,6 +3621,45 @@ proxies:
       "path": "/ray"
       headers:
         "Host": "lg30.cfcdn3.xyz"
+  - name: "vmess-141.101.114.20-443"
+    type: vmess
+    server: "141.101.114.20"
+    port: 443
+    uuid: "176b598f-445b-41ac-9d2a-430c5c4df26a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/dongtaiwang.com"
+      headers:
+        "Host": "clash1.trump2023.net"
+  - name: "vmess-141.101.114.150-443"
+    type: vmess
+    server: "141.101.114.150"
+    port: 443
+    uuid: "5f64fa65-7b14-49c5-954d-aa15c6bfcacd"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/dongtaiwang.com"
+      headers:
+        "Host": "clash6.ssr-free.xyz"
+  - name: "vmess-141.101.114.120-443"
+    type: vmess
+    server: "141.101.114.120"
+    port: 443
+    uuid: "33aa57df-1c93-4318-9fce-e850437ee781"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/dongtaiwang.com"
+      headers:
+        "Host": "lg1.cfcdn3.xyz"
   - name: "vmess-51.75.160.126-80"
     type: vmess
     server: "51.75.160.126"
@@ -2958,20 +4000,13 @@ proxies:
     port: 5000
     cipher: "aes-256-gcm"
     password: "Y6R9pAtvxxzmGC"
-  - name: "vmess-141.101.114.20-443"
-    type: vmess
-    server: "141.101.114.20"
-    port: 443
-    uuid: "176b598f-445b-41ac-9d2a-430c5c4df26a"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/dongtaiwang.com"
-      headers:
-        "Host": "clash1.trump2023.net"
-  - name: "ss-51.222.155.32-5003-2"
+  - name: "ss-51.222.155.113-5601-2"
+    type: ss
+    server: "51.222.155.113"
+    port: 5601
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+  - name: "ss-51.222.155.32-5003-3"
     type: ss
     server: "51.222.155.32"
     port: 5003
@@ -2995,12 +4030,19 @@ proxies:
     port: 5112
     cipher: "chacha20-ietf-poly1305"
     password: "VVlAff77CnAU43Aoc5j15Y"
-  - name: "ss-15.204.247.124-2375"
-    type: ss
-    server: "15.204.247.124"
-    port: 2375
-    cipher: "aes-256-gcm"
-    password: "faBAoD54k87UJG7"
+  - name: "vmess-141.101.114.102-443"
+    type: vmess
+    server: "141.101.114.102"
+    port: 443
+    uuid: "5f64fa65-7b14-49c5-954d-aa15c6bfcacd"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/dongtaiwang.com"
+      headers:
+        "Host": "clash6.ssr-free.xyz"
   - name: "trojan-msl-fl-100.marshonet.store-8228"
     type: trojan
     server: "msl-fl-100.marshonet.store"
@@ -3008,7 +4050,7 @@ proxies:
     password: "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB"
     tls: true
     servername: "msl-fl-100.marshonet.store"
-  - name: "vmess-47.244.120.197-44867-3"
+  - name: "vmess-47.244.120.197-44867-2"
     type: vmess
     server: "47.244.120.197"
     port: 44867
@@ -3020,7 +4062,7 @@ proxies:
       "path": "/arki"
       headers:
         "Host": "47.244.120.197"
-  - name: "vmess-47.244.120.197-36703-2"
+  - name: "vmess-47.244.120.197-36703-3"
     type: vmess
     server: "47.244.120.197"
     port: 36703
@@ -3030,7 +4072,7 @@ proxies:
     network: ws
     ws-opts:
       "path": "/arki"
-  - name: "vmess-47.244.120.197-23026-2"
+  - name: "vmess-47.244.120.197-23026-4"
     type: vmess
     server: "47.244.120.197"
     port: 23026
@@ -3056,19 +4098,12 @@ proxies:
       "path": "/ws-vmess"
       headers:
         "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
-  - name: "vmess-141.101.114.150-443"
-    type: vmess
-    server: "141.101.114.150"
+  - name: "ss-47.254.200.156-443"
+    type: ss
+    server: "47.254.200.156"
     port: 443
-    uuid: "5f64fa65-7b14-49c5-954d-aa15c6bfcacd"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/dongtaiwang.com"
-      headers:
-        "Host": "clash6.ssr-free.xyz"
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
   - name: "trojan-ddrr1.tube-cat.com-32896"
     type: trojan
     server: "ddrr1.tube-cat.com"
@@ -3076,14 +4111,14 @@ proxies:
     password: "d7563108-615c-4338-a7bd-77f359869a4a"
     tls: true
     servername: "r.kr2.cat.bilibili.com#🇯🇵JP-218.33.111.31-0606"
-  - name: "vmess-172.245.106.236-23567-2"
+  - name: "vmess-172.245.106.236-23567-3"
     type: vmess
     server: "172.245.106.236"
     port: 23567
     uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
     alterId: 0
     cipher: "auto"
-  - name: "vmess-172.245.106.236-52080-2"
+  - name: "vmess-172.245.106.236-52080-3"
     type: vmess
     server: "172.245.106.236"
     port: 52080
@@ -3292,7 +4327,7 @@ proxies:
       "path": "/"
       headers:
         "Host": "sg-vm.5577472.xyz"
-  - name: "vmess-141.101.114.102-443"
+  - name: "vmess-141.101.114.102-443-2"
     type: vmess
     server: "141.101.114.102"
     port: 443
@@ -5328,18 +6363,6 @@ proxies:
     network: ws
     ws-opts:
       "path": "/assignment"
-  - name: "vmess-132.145.80.230-80"
-    type: vmess
-    server: "132.145.80.230"
-    port: 80
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/cctv13.m3u8"
-      headers:
-        "Host": "kr02.a0a.xyz"
   - name: "vmess-172.67.153.127-443"
     type: vmess
     server: "172.67.153.127"
@@ -5552,7 +6575,7 @@ proxies:
       "path": "/"
       headers:
         "Host": "ssrsub.v01.asuka.buzz"
-  - name: "vmess-www.shopify.com-443"
+  - name: "vmess-www.shopify.com-443-2"
     type: vmess
     server: "www.shopify.com"
     port: 443
@@ -6653,6 +7676,19 @@ proxies:
       "path": "linkvws"
       headers:
         "Host": "kampong.org"
+  - name: "vmess-57.129.25.22-443"
+    type: vmess
+    server: "57.129.25.22"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/linkvws"
+      headers:
+        "Host": "o.metuji.com"
   - name: "vmess-57.129.25.23-443"
     type: vmess
     server: "57.129.25.23"
@@ -6819,6 +7855,19 @@ proxies:
       "path": "linkvws"
       headers:
         "Host": "serkat.org"
+  - name: "vmess-15.235.85.147-443"
+    type: vmess
+    server: "15.235.85.147"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "linkvws"
+      headers:
+        "Host": "pelang.org"
   - name: "vmess-185.146.173.25-80"
     type: vmess
     server: "185.146.173.25"
@@ -9786,7 +10835,7 @@ proxies:
       "path": "/VHONOFZ3"
       headers:
         "Host": "lg1.cfcdn2.xyz"
-  - name: "vmess-141.101.114.120-443"
+  - name: "vmess-141.101.114.120-443-2"
     type: vmess
     server: "141.101.114.120"
     port: 443
@@ -11656,12 +12705,6 @@ proxies:
     port: 443
     cipher: "aes-256-cfb"
     password: "amazonskr05"
-  - name: "ss-43.206.219.140-443"
-    type: ss
-    server: "43.206.219.140"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
   - name: "vmess-141.193.213.20-443-4"
     type: vmess
     server: "141.193.213.20"
@@ -12064,19 +13107,19 @@ proxies:
     port: 443
     cipher: "aes-256-gcm"
     password: "pKEW8JPByTVTLtM"
-  - name: "vmess-141.101.114.120-443-2"
+  - name: "vmess-172.64.155.30-2053"
     type: vmess
-    server: "141.101.114.120"
-    port: 443
-    uuid: "33aa57df-1c93-4318-9fce-e850437ee781"
+    server: "172.64.155.30"
+    port: 2053
+    uuid: "8afc6cdf-4f0a-4725-a44c-5dacdc2b2784"
     alterId: 0
     cipher: "auto"
     tls: true
     network: ws
     ws-opts:
-      "path": "/dongtaiwang.com"
+      "path": "/"
       headers:
-        "Host": "lg1.cfcdn3.xyz"
+        "Host": "haxeu2.zikkcc.ga"
   - name: "trojan-51.77.213.197-443"
     type: trojan
     server: "51.77.213.197"
@@ -12214,27 +13257,23 @@ proxies:
     password: "b26e31e5-eac1-45b0-9069-83830bd69521"
     tls: true
     servername: "hkt.iamnotagoodman.com#🇭🇰HK-20.187.85.198-5207"
-  - name: "vmess-168.110.63.247-8081-2"
+  - name: "ss-5.188.181.201-9003"
+    type: ss
+    server: "5.188.181.201"
+    port: 9003
+    cipher: "aes-256-cfb"
+    password: "JdmRK9gMEqFgs8nP"
+  - name: "vmess-154.92.9.81-443"
     type: vmess
-    server: "168.110.63.247"
-    port: 8081
-    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
-    alterId: 0
-    cipher: "auto"
-    network: ws
-    ws-opts:
-      "path": "/"
-  - name: "vmess-104.18.14.229-443"
-    type: vmess
-    server: "104.18.14.229"
+    server: "154.92.9.81"
     port: 443
-    uuid: "b3a21def-5fcc-47a8-a6a0-a34e29d5288a"
+    uuid: "dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3"
     alterId: 0
     cipher: "auto"
     tls: true
     network: ws
     ws-opts:
-      "path": "/wss51068"
+      "path": "/blue"
   - name: "vmess-shopify.com-80-4"
     type: vmess
     server: "shopify.com"
@@ -12485,7 +13524,7 @@ proxies:
     network: ws
     ws-opts:
       "path": "/anti13.zingfast.vn"
-  - name: "vmess-188.114.99.137-443"
+  - name: "vmess-188.114.99.137-443-2"
     type: vmess
     server: "188.114.99.137"
     port: 443
@@ -12497,24 +13536,27 @@ proxies:
     network: ws
     ws-opts:
       "path": "/hls/cctv5phd.m3u8"
-  - name: "vmess-141.101.114.102-443-2"
-    type: vmess
-    server: "141.101.114.102"
-    port: 443
-    uuid: "5f64fa65-7b14-49c5-954d-aa15c6bfcacd"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/dongtaiwang.com"
-      headers:
-        "Host": "clash6.ssr-free.xyz"
-  - name: "vmess-47.244.120.197-36703-3"
+  - name: "ss-5.188.181.201-9042"
+    type: ss
+    server: "5.188.181.201"
+    port: 9042
+    cipher: "aes-256-cfb"
+    password: "S7KwUu7yBy58S3Ga"
+  - name: "vmess-47.244.120.197-36703-4"
     type: vmess
     server: "47.244.120.197"
     port: 36703
     uuid: "45b83519-9c4f-4052-a11b-02e017b636d4"
+    alterId: 0
+    cipher: "auto"
+    network: ws
+    ws-opts:
+      "path": "/arki?ed=2048"
+  - name: "vmess-47.244.120.197-44867-3"
+    type: vmess
+    server: "47.244.120.197"
+    port: 44867
+    uuid: "845e6b08-2919-4290-ade0-5dc7dcea59ca"
     alterId: 0
     cipher: "auto"
     network: ws
@@ -12530,20 +13572,19 @@ proxies:
     network: ws
     ws-opts:
       "path": "/vmess/"
-  - name: "vmess-172.64.155.30-2053"
+  - name: "vmess-15.235.147.186-80-3"
     type: vmess
-    server: "172.64.155.30"
-    port: 2053
-    uuid: "8afc6cdf-4f0a-4725-a44c-5dacdc2b2784"
+    server: "15.235.147.186"
+    port: 80
+    uuid: "6fea1649-425b-4092-bf53-29792152c925"
     alterId: 0
     cipher: "auto"
-    tls: true
     network: ws
     ws-opts:
-      "path": "/"
+      "path": "/sshkit/Ertusg86/635014638c264/"
       headers:
-        "Host": "haxeu2.zikkcc.ga"
-  - name: "vmess-172.64.145.93-443"
+        "Host": "15.235.147.186"
+  - name: "vmess-172.64.145.93-443-2"
     type: vmess
     server: "172.64.145.93"
     port: 443
@@ -12567,19 +13608,17 @@ proxies:
     network: ws
     ws-opts:
       "path": "/hls/cctv5phd.m3u8"
-  - name: "vmess-15.235.147.186-80-3"
+  - name: "vmess-168.110.63.247-8081-2"
     type: vmess
-    server: "15.235.147.186"
-    port: 80
-    uuid: "6fea1649-425b-4092-bf53-29792152c925"
+    server: "168.110.63.247"
+    port: 8081
+    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
     alterId: 0
     cipher: "auto"
     network: ws
     ws-opts:
-      "path": "/sshkit/Ertusg86/635014638c264/"
-      headers:
-        "Host": "15.235.147.186"
-  - name: "vmess-www.shopify.com-443-2"
+      "path": "/vless"
+  - name: "vmess-www.shopify.com-443-3"
     type: vmess
     server: "www.shopify.com"
     port: 443
@@ -12605,7 +13644,7 @@ proxies:
     network: ws
     ws-opts:
       "path": "/lMnsZUN4/"
-  - name: "vmess-104.18.42.163-443"
+  - name: "vmess-104.18.42.163-443-2"
     type: vmess
     server: "104.18.42.163"
     port: 443
@@ -12629,12 +13668,6 @@ proxies:
     password: "humanity"
     tls: true
     servername: "www.cordweave.com#🇺🇸US-179.255.132.69-5743"
-  - name: "ss-5.188.181.201-9003"
-    type: ss
-    server: "5.188.181.201"
-    port: 9003
-    cipher: "aes-256-cfb"
-    password: "JdmRK9gMEqFgs8nP"
   - name: "trojan-18.179.31.199-443"
     type: trojan
     server: "18.179.31.199"
@@ -14707,17 +15740,6 @@ proxies:
     network: ws
     ws-opts:
       "path": "/blue"
-  - name: "vmess-154.92.9.81-443"
-    type: vmess
-    server: "154.92.9.81"
-    port: 443
-    uuid: "dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: ws
-    ws-opts:
-      "path": "/blue"
   - name: "vmess-154.92.9.81-80"
     type: vmess
     server: "154.92.9.81"
@@ -16378,6 +17400,17 @@ proxies:
     network: ws
     ws-opts:
       "path": "/speedtest"
+  - name: "vmess-104.18.14.229-443"
+    type: vmess
+    server: "104.18.14.229"
+    port: 443
+    uuid: "b3a21def-5fcc-47a8-a6a0-a34e29d5288a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: ws
+    ws-opts:
+      "path": "/wss51068"
   - name: "vmess-104.17.95.4-443"
     type: vmess
     server: "104.17.95.4"
