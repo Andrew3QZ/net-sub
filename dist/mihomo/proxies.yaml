@@ -24,6 +24,22 @@ proxies:
     server: "89.40.166.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+  - name: "vless-203.57.51.177-8443"
+    type: vless
+    server: "203.57.51.177"
+    port: 8443
+    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "203.57.51.177"
+  - name: "vless-209.200.246.148-443"
+    type: vless
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    client-fingerprint: "firefox"
   - name: "vless-104.18.109.147-2052"
     type: vless
     server: "104.18.109.147"
@@ -44,29 +60,34 @@ proxies:
       "path": "/"
       headers:
         "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "vless-82.153.233.70-52014"
+    type: vless
+    server: "82.153.233.70"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
   - name: "vless-178.83.209.106-52014"
     type: vless
     server: "178.83.209.106"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-  - name: "vless-189.74.118.19-443"
+  - name: "vless-leviko-de2771.shopingggg.ir-443"
     type: vless
-    server: "189.74.118.19"
+    server: "leviko-de2771.shopingggg.ir"
     port: 443
-    uuid: "7b874035-5cb5-4942-9998-5789ff17462e"
-    client-fingerprint: "chrome"
+    uuid: "7105fc6b-928b-4526-936b-1ee8eb154796"
   - name: "vless-c3c488t.de27.hopnode.icu-443"
     type: vless
     server: "c3c488t.de27.hopnode.icu"
     port: 443
     uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
     client-fingerprint: "chrome"
-  - name: "vless-daa92e0e9a3f276b529e6a07.excloud.fun-25012"
+  - name: "vless-64.204.147.25-52014"
     type: vless
-    server: "daa92e0e9a3f276b529e6a07.excloud.fun"
-    port: 25012
-    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
-    client-fingerprint: "chrome"
+    server: "64.204.147.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
   - name: "vless-ov-france1.09vpn.com-80"
     type: vless
     server: "ov-france1.09vpn.com"
@@ -82,6 +103,12 @@ proxies:
     server: "62.210.91.2"
     port: 23576
     uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+  - name: "vless-38.114.120.13-52014"
+    type: vless
+    server: "38.114.120.13"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
   - name: "vless-57.129.131.200-4443"
     type: vless
     server: "57.129.131.200"
@@ -103,12 +130,11 @@ proxies:
       "path": "/fp=chrome"
       headers:
         "Host": "xx.jimobenpao.com"
-  - name: "vless-82.118.16.187-443"
+  - name: "vless-aws32-6220.ir-learn.com-443"
     type: vless
-    server: "82.118.16.187"
+    server: "aws32-6220.ir-learn.com"
     port: 443
-    uuid: "dc2259c4-388e-4285-ba18-df619b6672b6"
-    client-fingerprint: "chrome"
+    uuid: "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4"
   - name: "vless-152.69.226.63-25555"
     type: vless
     server: "152.69.226.63"
@@ -117,12 +143,22 @@ proxies:
     network: ws
     ws-opts:
       "path": "/"
+  - name: "vless-2.27.130.64-443"
+    type: vless
+    server: "2.27.130.64"
+    port: 443
+    uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
   - name: "vless-app.streamru19.net-443"
     type: vless
     server: "app.streamru19.net"
     port: 443
     uuid: "72bbc413-5e5a-4ccc-900e-6be220b0de03"
     client-fingerprint: "firefox"
+  - name: "vless-66.248.205.34-443"
+    type: vless
+    server: "66.248.205.34"
+    port: 443
+    uuid: "97e864de-1ea1-4b12-8196-f9c98c56d2b2"
   - name: "vless-212.2.34.190-443"
     type: vless
     server: "212.2.34.190"
@@ -135,12 +171,30 @@ proxies:
     port: 443
     uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
     client-fingerprint: "chrome"
+  - name: "vless-2.59.183.167-443"
+    type: vless
+    server: "2.59.183.167"
+    port: 443
+    uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f"
+    client-fingerprint: "chrome"
+  - name: "vless-daa92e0e9a3f276b529e6a07.excloud.fun-25012"
+    type: vless
+    server: "daa92e0e9a3f276b529e6a07.excloud.fun"
+    port: 25012
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    client-fingerprint: "chrome"
   - name: "vless-138.124.86.230-48115"
     type: vless
     server: "138.124.86.230"
     port: 48115
     uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
     client-fingerprint: "firefox"
+  - name: "vless-specialforces.asia-443"
+    type: vless
+    server: "specialforces.asia"
+    port: 443
+    uuid: "ced310d4-b55a-484a-a048-7d5151347c55"
+    client-fingerprint: "chrome"
   - name: "vless-cu.877774.xyz-443"
     type: vless
     server: "cu.877774.xyz"
@@ -221,11 +275,6 @@ proxies:
       "path": "/fp=chrome"
       headers:
         "Host": "xx.jimobenpao.com"
-  - name: "vless-62.210.91.10-23576"
-    type: vless
-    server: "62.210.91.10"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
   - name: "vless-104.21.70.21-8080"
     type: vless
     server: "104.21.70.21"
@@ -251,7 +300,17 @@ proxies:
     server: "6eceedt.tr2.safetunn.shop"
     port: 443
     uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
+  - name: "vless-152.67.255.223-443"
+    type: vless
+    server: "152.67.255.223"
+    port: 443
+    uuid: "21c3e20d-f0e2-4d6c-b489-bc8801686fed"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "152.67.255.223"
   - name: "vless-aws52-f20e.ir-learn.com-443"
     type: vless
     server: "aws52-f20e.ir-learn.com"
@@ -448,21 +507,15 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-186.190.215.207-19999"
-    type: ss
-    server: "186.190.215.207"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-79.127.184.75-19999"
-    type: ss
-    server: "79.127.184.75"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-152.233.16.130-19999"
     type: ss
     server: "152.233.16.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-152.233.20.235-19999"
+    type: ss
+    server: "152.233.20.235"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -511,6 +564,12 @@ proxies:
   - name: "ss-82.153.62.145-19999"
     type: ss
     server: "82.153.62.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.242.31.117-19999"
+    type: ss
+    server: "151.242.31.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -718,9 +777,27 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-141.98.101.181-443"
+    type: ss
+    server: "141.98.101.181"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
   - name: "ss-141.98.101.178-443"
     type: ss
     server: "141.98.101.178"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "ss-141.98.101.182-443"
+    type: ss
+    server: "141.98.101.182"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "ss-141.98.101.179-443"
+    type: ss
+    server: "141.98.101.179"
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
@@ -730,6 +807,12 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.207.142.92-3443"
+    type: ss
+    server: "38.207.142.92"
+    port: 3443
+    cipher: "chacha20-ietf-poly1305"
+    password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
   - name: "ss-79.176.255.18-19999"
     type: ss
     server: "79.176.255.18"
@@ -958,12 +1041,6 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.242.20.27-19999"
-    type: ss
-    server: "151.242.20.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-152.233.3.33-19999"
     type: ss
     server: "152.233.3.33"
@@ -1036,36 +1113,6 @@ proxies:
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.213-8080"
-    type: ss
-    server: "82.38.31.213"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.178-8080"
-    type: ss
-    server: "82.38.31.178"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-178.83.185.156-8080"
-    type: ss
-    server: "178.83.185.156"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-82.38.31.201-8080"
-    type: ss
-    server: "82.38.31.201"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-108.181.122.170-443"
-    type: ss
-    server: "108.181.122.170"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "CJmTCCx7Ltud"
   - name: "ss-151.241.36.9-19999"
     type: ss
     server: "151.241.36.9"
@@ -1120,6 +1167,12 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-91.124.168.9-19999"
+    type: ss
+    server: "91.124.168.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-158.173.142.9-19999"
     type: ss
     server: "158.173.142.9"
@@ -1144,9 +1197,33 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.86.135.39-19999"
+    type: ss
+    server: "38.86.135.39"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-23.108.41.72-19999"
+    type: ss
+    server: "23.108.41.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-66.163.114.246-19999"
+    type: ss
+    server: "66.163.114.246"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "ss-216.106.176.112-19999"
     type: ss
     server: "216.106.176.112"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-188.208.49.18-19999"
+    type: ss
+    server: "188.208.49.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1302,12 +1379,6 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "ss-91.124.168.9-19999"
-    type: ss
-    server: "91.124.168.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "vless-91.124.168.7-52014"
     type: vless
     server: "91.124.168.7"
@@ -1413,130 +1484,27 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "ss-188.208.49.18-19999"
-    type: ss
-    server: "188.208.49.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "vless-137.175.6.36-443"
     type: vless
     server: "137.175.6.36"
     port: 443
     uuid: "b21ad2f4-9e4e-4258-80de-5c862cd612c5"
     client-fingerprint: "chrome"
-  - name: "vmess-82.153.62.44-1270"
-    type: vmess
-    server: "82.153.62.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.161-1270"
-    type: vmess
-    server: "64.204.147.161"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-www.hcaptcha.com-80"
+  - name: "vless-151.244.213.43-52014"
     type: vless
-    server: "www.hcaptcha.com"
-    port: 80
-    uuid: "42c5efc2-9479-49c3-8f4a-88855427cb0c"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "worker3.cipek2755.workers.dev"
-  - name: "ss-152.233.20.235-19999"
-    type: ss
-    server: "152.233.20.235"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vmess-151.244.213.24-11371"
-    type: vmess
-    server: "151.244.213.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-151.244.213.25-52014"
-    type: vless
-    server: "151.244.213.25"
+    server: "151.244.213.43"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     client-fingerprint: "random"
-  - name: "vmess-151.244.213.42-11371"
+  - name: "vmess-151.244.213.53-1270"
     type: vmess
-    server: "151.244.213.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.51-11371"
-    type: vmess
-    server: "151.244.213.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.26-1270"
-    type: vmess
-    server: "151.244.213.26"
+    server: "151.244.213.53"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.62-1270"
-    type: vmess
-    server: "151.244.213.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.60-11371"
-    type: vmess
-    server: "151.244.213.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-178.94.213.16-52014"
-    type: vless
-    server: "178.94.213.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-r7.pythonmakemigreat.wiki-8443"
-    type: vless
-    server: "r7.pythonmakemigreat.wiki"
-    port: 8443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    client-fingerprint: "safari"
-  - name: "vless-91.107.252.231-443"
-    type: vless
-    server: "91.107.252.231"
-    port: 443
-    uuid: "894bfb03-ccd6-46b8-bc62-42a081b3e539"
-    client-fingerprint: "chrome"
   - name: "vmess-64.204.147.251-1270"
     type: vmess
     server: "64.204.147.251"
@@ -1546,43 +1514,6 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vless-152.53.33.156-443"
-    type: vless
-    server: "152.53.33.156"
-    port: 443
-    uuid: "9056b54b-fee1-4c05-a7a2-bacfb296eb7a"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "152.53.33.156"
-  - name: "vless-135.126.85.18-443"
-    type: vless
-    server: "135.126.85.18"
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    client-fingerprint: "qq"
-  - name: "vmess-64.204.147.89-1270"
-    type: vmess
-    server: "64.204.147.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-c2a3fcg.de27.hopnode.icu-443"
-    type: vless
-    server: "c2a3fcg.de27.hopnode.icu"
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    client-fingerprint: "firefox"
-  - name: "vless-r8.pythonmakemigreat.wiki-443"
-    type: vless
-    server: "r8.pythonmakemigreat.wiki"
-    port: 443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    client-fingerprint: "ios"
   - name: "vmess-64.204.147.53-1270"
     type: vmess
     server: "64.204.147.53"
@@ -1592,26 +1523,18 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vless-kx7.pythonmakemigreat.wiki-8443"
+  - name: "vmess-64.204.147.89-1270"
+    type: vmess
+    server: "64.204.147.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-132.243.65.220-8443"
     type: vless
-    server: "kx7.pythonmakemigreat.wiki"
-    port: 8443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    client-fingerprint: "safari"
-  - name: "vless-64.204.147.25-52014"
-    type: vless
-    server: "64.204.147.25"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-83ba93671d.xorvia.ir-2091"
-    type: vless
-    server: "83ba93671d.xorvia.ir"
-    port: 2091
-    uuid: "152a0c84-82e4-4013-87f0-9389077dcb70"
-  - name: "vless-132.243.65.36-8443"
-    type: vless
-    server: "132.243.65.36"
+    server: "132.243.65.220"
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     client-fingerprint: "chrome"
@@ -1621,1015 +1544,7 @@ proxies:
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     client-fingerprint: "firefox"
-  - name: "vless-es1.efv.me-443"
-    type: vless
-    server: "es1.efv.me"
-    port: 443
-    uuid: "a44e64bc-72fb-41e6-97ac-54ab1b97d7b9"
-    client-fingerprint: "chrome"
-  - name: "vless-193.148.253.228-443"
-    type: vless
-    server: "193.148.253.228"
-    port: 443
-    uuid: "bfa64ad8-5318-405f-a715-06d5b3479681"
-    client-fingerprint: "chrome"
-  - name: "vmess-202.50.253.69-11371"
-    type: vmess
-    server: "202.50.253.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-201.24.113.15-7443"
-    type: vless
-    server: "201.24.113.15"
-    port: 7443
-    uuid: "69d4ab17-6127-4dd2-a5da-b583f29c1993"
-    network: ws
-    ws-opts:
-      "path": "/apifp=chrome"
-      headers:
-        "Host": "rockdash113.argonaft2.online"
-  - name: "vmess-151.242.20.26-1270"
-    type: vmess
-    server: "151.242.20.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-3642abt.pl4.fernpath.top-443"
-    type: vless
-    server: "3642abt.pl4.fernpath.top"
-    port: 443
-    uuid: "2572194e-39b2-4c45-a0a5-a29d3fb4c722"
-    client-fingerprint: "firefox"
-  - name: "vless-19636dx.pl15.hollins.pics-443"
-    type: vless
-    server: "19636dx.pl15.hollins.pics"
-    port: 443
-    uuid: "8bb9eb74-b75c-42a5-8679-eec47e8169ec"
-    client-fingerprint: "chrome"
-  - name: "vless-5852aax.pl7.fernpath.top-443"
-    type: vless
-    server: "5852aax.pl7.fernpath.top"
-    port: 443
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
-    client-fingerprint: "firefox"
-  - name: "vless-6d0d3ct.se5.h1clayd.shop-443"
-    type: vless
-    server: "6d0d3ct.se5.h1clayd.shop"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    client-fingerprint: "chrome"
-  - name: "vless-138.2.100.146-8443"
-    type: vless
-    server: "138.2.100.146"
-    port: 8443
-    uuid: "4e45bb9e-df5c-430d-8204-d43b12ae528a"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "138.2.100.146"
-  - name: "vless-158.178.233.216-443"
-    type: vless
-    server: "158.178.233.216"
-    port: 443
-    uuid: "1b03a5f0-46c7-4e33-a019-6412935d58ef"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "158.178.233.216"
-  - name: "vless-specialforces.asia-443"
-    type: vless
-    server: "specialforces.asia"
-    port: 443
-    uuid: "ced310d4-b55a-484a-a048-7d5151347c55"
-    client-fingerprint: "chrome"
-  - name: "vless-104.18.99.69-443"
-    type: vless
-    server: "104.18.99.69"
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    network: ws
-    ws-opts:
-      "path": "/fp=chrome"
-      headers:
-        "Host": "xx.jimobenpao.com"
-  - name: "vless-209.141.46.247-8443"
-    type: vless
-    server: "209.141.46.247"
-    port: 8443
-    uuid: "9b5d497d-06fd-4a0a-b4de-650d1a21e384"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "209.141.46.247"
-  - name: "vless-9.247.54.226-443"
-    type: vless
-    server: "9.247.54.226"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    client-fingerprint: "firefox"
-  - name: "ss-66.163.114.246-19999"
-    type: ss
-    server: "66.163.114.246"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vless-192.9.150.46-443"
-    type: vless
-    server: "192.9.150.46"
-    port: 443
-    uuid: "ac1b5675-ee9a-4501-82e9-49f1944d7aa0"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "192.9.150.46"
-  - name: "vmess-hs.tkgcloud.cn-55590"
-    type: vmess
-    server: "hs.tkgcloud.cn"
-    port: 55590
-    uuid: "0ce793cc-4078-4518-960a-892130488fd0"
-    alterId: 0
-    cipher: "auto"
-  - name: "vless-45.61.188.158-8443"
-    type: vless
-    server: "45.61.188.158"
-    port: 8443
-    uuid: "609a5fff-733e-4ceb-b8c5-fb5b6da89382"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "45.61.188.158"
-  - name: "vless-172.67.67.89-443"
-    type: vless
-    server: "172.67.67.89"
-    port: 443
-    uuid: "54a84681-99f5-4cff-b42a-832746b0877d"
-    network: ws
-    ws-opts:
-      "path": "/fp=chrome"
-      headers:
-        "Host": "xx.jimobenpao.com"
-  - name: "vmess-151.244.213.24-11371-2"
-    type: vmess
-    server: "151.244.213.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.244.213.42-11371-2"
-    type: vmess
-    server: "151.244.213.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.244.213.51-11371-2"
-    type: vmess
-    server: "151.244.213.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.244.213.26-1270-2"
-    type: vmess
-    server: "151.244.213.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.244.213.62-1270-2"
-    type: vmess
-    server: "151.244.213.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.244.213.60-11371-2"
-    type: vmess
-    server: "151.244.213.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-64.204.147.251-1270-2"
-    type: vmess
-    server: "64.204.147.251"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-64.204.147.89-1270-2"
-    type: vmess
-    server: "64.204.147.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-64.204.147.161-1270-2"
-    type: vmess
-    server: "64.204.147.161"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-64.204.147.53-1270-2"
-    type: vmess
-    server: "64.204.147.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-82.153.62.44-1270-2"
-    type: vmess
-    server: "82.153.62.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-202.50.253.69-11371-2"
-    type: vmess
-    server: "202.50.253.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-151.242.20.26-1270-2"
-    type: vmess
-    server: "151.242.20.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-  - name: "vmess-hs.tkgcloud.cn-55590-2"
-    type: vmess
-    server: "hs.tkgcloud.cn"
-    port: 55590
-    uuid: "0ce793cc-4078-4518-960a-892130488fd0"
-    alterId: 0
-    cipher: "auto"
-  - name: "vless-217.119.143.9-52014"
-    type: vless
-    server: "217.119.143.9"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-119.59.98.52-443"
-    type: vless
-    server: "119.59.98.52"
-    port: 443
-    uuid: "64f1b1f0-6544-41c0-9ebf-c57997383b63"
-    client-fingerprint: "chrome"
-  - name: "vless-140.174.60.5-443"
-    type: vless
-    server: "140.174.60.5"
-    port: 443
-    uuid: "1fc77a9a-def5-4dd1-8700-d588f630190a"
-    client-fingerprint: "chrome"
-  - name: "vless-108.181.14.35-443"
-    type: vless
-    server: "108.181.14.35"
-    port: 443
-    uuid: "0c537c79-8bf2-450b-a713-6cbe938df91c"
-    client-fingerprint: "chrome"
-  - name: "vmess-151.244.213.42-11371-3"
-    type: vmess
-    server: "151.244.213.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vless-203.57.51.177-8443"
-    type: vless
-    server: "203.57.51.177"
-    port: 8443
-    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "203.57.51.177"
-  - name: "ss-151.244.213.27-19999-2"
-    type: ss
-    server: "151.244.213.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.45-19999-2"
-    type: ss
-    server: "151.244.213.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.54-19999-2"
-    type: ss
-    server: "151.244.213.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.9-19999-2"
-    type: ss
-    server: "151.244.213.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vless-151.244.213.43-52014"
-    type: vless
-    server: "151.244.213.43"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-151.244.213.52-52014"
-    type: vless
-    server: "151.244.213.52"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-151.244.213.7-52014"
-    type: vless
-    server: "151.244.213.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vmess-151.244.213.24-11371-3"
-    type: vmess
-    server: "151.244.213.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.26-1270-3"
-    type: vmess
-    server: "151.244.213.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.33-11371"
-    type: vmess
-    server: "151.244.213.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.51-11371-3"
-    type: vmess
-    server: "151.244.213.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.53-1270"
-    type: vmess
-    server: "151.244.213.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.60-11371-3"
-    type: vmess
-    server: "151.244.213.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.244.213.62-1270-3"
-    type: vmess
-    server: "151.244.213.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "ss-82.153.62.145-19999-2"
-    type: ss
-    server: "82.153.62.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vmess-64.204.147.161-1270-3"
-    type: vmess
-    server: "64.204.147.161"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-64.204.147.251-1270-3"
-    type: vmess
-    server: "64.204.147.251"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-64.204.147.53-1270-3"
-    type: vmess
-    server: "64.204.147.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-64.204.147.69-11371"
-    type: vmess
-    server: "64.204.147.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-64.204.147.89-1270-3"
-    type: vmess
-    server: "64.204.147.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-82.153.62.44-1270-3"
-    type: vmess
-    server: "82.153.62.44"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vless-132.243.65.220-8443"
-    type: vless
-    server: "132.243.65.220"
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    tls: true
-    servername: "ee3.relayhub.icu"
-    client-fingerprint: "chrome"
-  - name: "vless-38.114.120.97-52014"
-    type: vless
-    server: "38.114.120.97"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vmess-202.50.253.69-11371-3"
-    type: vmess
-    server: "202.50.253.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-151.242.20.26-1270-3"
-    type: vmess
-    server: "151.242.20.26"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vless-164.5.225.111-443"
-    type: vless
-    server: "164.5.225.111"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    client-fingerprint: "firefox"
-  - name: "ss-38.86.135.39-19999"
-    type: ss
-    server: "38.86.135.39"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vless-146.235.213.231-8443"
-    type: vless
-    server: "146.235.213.231"
-    port: 8443
-    uuid: "1a7bd342-f410-4d08-bd52-124ac97f01df"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "146.235.213.231"
-  - name: "vless-152.67.255.223-443"
-    type: vless
-    server: "152.67.255.223"
-    port: 443
-    uuid: "21c3e20d-f0e2-4d6c-b489-bc8801686fed"
-    network: ws
-    ws-opts:
-      "path": "/"
-      headers:
-        "Host": "152.67.255.223"
   - name: "vmess-38.86.135.39-1270"
-    type: vmess
-    server: "38.86.135.39"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "none"
-    tls: true
-  - name: "vmess-hs.tkgcloud.cn-55590-3"
-    type: vmess
-    server: "hs.tkgcloud.cn"
-    port: 55590
-    uuid: "0ce793cc-4078-4518-960a-892130488fd0"
-    alterId: 0
-    cipher: "none"
-  - name: "vmess-151.244.213.33-11371-2"
-    type: vmess
-    server: "151.244.213.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-196.196.148.227-443"
-    type: vless
-    server: "196.196.148.227"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    client-fingerprint: "chrome"
-  - name: "ss-151.244.213.9-19999-3"
-    type: ss
-    server: "151.244.213.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.145-19999-3"
-    type: ss
-    server: "82.153.62.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vmess-64.204.147.251-1270-4"
-    type: vmess
-    server: "64.204.147.251"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.62-1270-4"
-    type: vmess
-    server: "151.244.213.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.51-11371-4"
-    type: vmess
-    server: "151.244.213.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-196.196.148.187-443"
-    type: vless
-    server: "196.196.148.187"
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    client-fingerprint: "chrome"
-  - name: "vmess-64.204.147.69-11371-2"
-    type: vmess
-    server: "64.204.147.69"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.161-1270-4"
-    type: vmess
-    server: "64.204.147.161"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.62-1270-5"
-    type: vmess
-    server: "151.244.213.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.251-1270-5"
-    type: vmess
-    server: "64.204.147.251"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "ss-151.244.213.54-19999-3"
-    type: ss
-    server: "151.244.213.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vmess-64.204.147.53-1270-4"
-    type: vmess
-    server: "64.204.147.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vless-138.16.160.132-443"
-    type: vless
-    server: "138.16.160.132"
-    port: 443
-    uuid: "Fluffy_VPN-IrUwcGXw"
-    client-fingerprint: "chrome"
-  - name: "vless-209.200.246.148-443"
-    type: vless
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    client-fingerprint: "firefox"
-  - name: "vless-82.153.233.70-52014"
-    type: vless
-    server: "82.153.233.70"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-leviko-de2771.shopingggg.ir-443"
-    type: vless
-    server: "leviko-de2771.shopingggg.ir"
-    port: 443
-    uuid: "7105fc6b-928b-4526-936b-1ee8eb154796"
-  - name: "vless-38.114.120.13-52014"
-    type: vless
-    server: "38.114.120.13"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    client-fingerprint: "random"
-  - name: "vless-aws32-6220.ir-learn.com-443"
-    type: vless
-    server: "aws32-6220.ir-learn.com"
-    port: 443
-    uuid: "b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4"
-  - name: "vless-2.27.130.64-443"
-    type: vless
-    server: "2.27.130.64"
-    port: 443
-    uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
-  - name: "vless-66.248.205.34-443"
-    type: vless
-    server: "66.248.205.34"
-    port: 443
-    uuid: "97e864de-1ea1-4b12-8196-f9c98c56d2b2"
-  - name: "vless-2.59.183.167-443"
-    type: vless
-    server: "2.59.183.167"
-    port: 443
-    uuid: "301d514e-4aa0-47b0-ba44-a0cb891cd52f"
-    client-fingerprint: "chrome"
-  - name: "ss-158.173.18.209-19999-2"
-    type: ss
-    server: "158.173.18.209"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.45-19999-3"
-    type: ss
-    server: "151.244.213.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.54-19999-4"
-    type: ss
-    server: "151.244.213.54"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.9-19999-4"
-    type: ss
-    server: "151.244.213.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.27-19999-3"
-    type: ss
-    server: "151.244.213.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-178.93.212.153-19999-2"
-    type: ss
-    server: "178.93.212.153"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-178.93.212.72-19999-2"
-    type: ss
-    server: "178.93.212.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-152.233.20.235-19999-2"
-    type: ss
-    server: "152.233.20.235"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.99-19999-2"
-    type: ss
-    server: "82.153.62.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.18-19999-2"
-    type: ss
-    server: "82.153.62.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.145-19999-4"
-    type: ss
-    server: "82.153.62.145"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.242.31.117-19999"
-    type: ss
-    server: "151.242.31.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.109.228.110-19999-2"
-    type: ss
-    server: "38.109.228.110"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.27-19999-2"
-    type: ss
-    server: "167.17.64.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-172.99.189.142-19999-2"
-    type: ss
-    server: "172.99.189.142"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.175-19999-2"
-    type: ss
-    server: "167.17.64.175"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.22-19999-2"
-    type: ss
-    server: "167.17.64.22"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-141.98.101.181-443"
-    type: ss
-    server: "141.98.101.181"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "ss-141.98.101.178-443-2"
-    type: ss
-    server: "141.98.101.178"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "ss-141.98.101.182-443"
-    type: ss
-    server: "141.98.101.182"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "ss-141.98.101.179-443"
-    type: ss
-    server: "141.98.101.179"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "ss-8.216.9.42-5555-2"
-    type: ss
-    server: "8.216.9.42"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.15.30-5555-2"
-    type: ss
-    server: "8.216.15.30"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.6.19-5555-2"
-    type: ss
-    server: "8.216.6.19"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.18.170-5555-2"
-    type: ss
-    server: "8.216.18.170"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.211.130.59-5555-2"
-    type: ss
-    server: "8.211.130.59"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.6.223-5555-2"
-    type: ss
-    server: "8.216.6.223"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-47.74.17.125-5555-2"
-    type: ss
-    server: "47.74.17.125"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.9.217-5555-2"
-    type: ss
-    server: "8.216.9.217"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.14.94-5555-2"
-    type: ss
-    server: "8.216.14.94"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.216.7.10-6666-2"
-    type: ss
-    server: "8.216.7.10"
-    port: 6666
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-47.74.18.249-5555-2"
-    type: ss
-    server: "47.74.18.249"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-8.209.249.190-5555-2"
-    type: ss
-    server: "8.209.249.190"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "ss-152.233.3.33-19999-2"
-    type: ss
-    server: "152.233.3.33"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-140.82.56.38-8388"
-    type: ss
-    server: "140.82.56.38"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "iOaIXNsQXVIxwmkY"
-  - name: "ss-82.38.31.216-8080-2"
-    type: ss
-    server: "82.38.31.216"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.207-8080-2"
-    type: ss
-    server: "82.38.31.207"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.203-8080-2"
-    type: ss
-    server: "82.38.31.203"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-193.29.139.198-8080-2"
-    type: ss
-    server: "193.29.139.198"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-149.88.107.74-19999-2"
-    type: ss
-    server: "149.88.107.74"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.107.47-19999-2"
-    type: ss
-    server: "149.88.107.47"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.86.135.39-19999-2"
-    type: ss
-    server: "38.86.135.39"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-23.108.41.72-19999"
-    type: ss
-    server: "23.108.41.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-66.163.114.246-19999-2"
-    type: ss
-    server: "66.163.114.246"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-216.106.176.112-19999-2"
-    type: ss
-    server: "216.106.176.112"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "vmess-151.244.213.53-1270-2"
-    type: vmess
-    server: "151.244.213.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.251-1270-6"
-    type: vmess
-    server: "64.204.147.251"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.53-1270-5"
-    type: vmess
-    server: "64.204.147.53"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.89-1270-4"
-    type: vmess
-    server: "64.204.147.89"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-  - name: "vmess-38.86.135.39-1270-2"
     type: vmess
     server: "38.86.135.39"
     port: 1270
@@ -2665,7 +1580,7 @@ proxies:
     port: 443
     uuid: "b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7"
     client-fingerprint: "unsafe"
-  - name: "vmess-64.204.147.89-1270-5"
+  - name: "vmess-64.204.147.89-1270-2"
     type: vmess
     server: "64.204.147.89"
     port: 1270
@@ -2674,7 +1589,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.62-1270-6"
+  - name: "vmess-151.244.213.62-1270"
     type: vmess
     server: "151.244.213.62"
     port: 1270
@@ -2683,7 +1598,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.60-11371-4"
+  - name: "vmess-151.244.213.60-11371"
     type: vmess
     server: "151.244.213.60"
     port: 11371
@@ -2692,7 +1607,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.161-1270-5"
+  - name: "vmess-64.204.147.161-1270"
     type: vmess
     server: "64.204.147.161"
     port: 1270
@@ -2737,6 +1652,12 @@ proxies:
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     client-fingerprint: "chrome"
+  - name: "vless-r8.pythonmakemigreat.wiki-443"
+    type: vless
+    server: "r8.pythonmakemigreat.wiki"
+    port: 443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    client-fingerprint: "firefox"
   - name: "ss-151.244.213.36-19999"
     type: ss
     server: "151.244.213.36"
@@ -2761,7 +1682,7 @@ proxies:
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     client-fingerprint: "random"
-  - name: "vmess-151.244.213.51-11371-5"
+  - name: "vmess-151.244.213.51-11371"
     type: vmess
     server: "151.244.213.51"
     port: 11371
@@ -2770,7 +1691,25 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.33-11371-3"
+  - name: "vless-151.244.213.25-52014"
+    type: vless
+    server: "151.244.213.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-151.244.213.52-52014"
+    type: vless
+    server: "151.244.213.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-151.244.213.7-52014"
+    type: vless
+    server: "151.244.213.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vmess-151.244.213.33-11371"
     type: vmess
     server: "151.244.213.33"
     port: 11371
@@ -2779,7 +1718,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.42-11371-4"
+  - name: "vmess-151.244.213.42-11371"
     type: vmess
     server: "151.244.213.42"
     port: 11371
@@ -2788,7 +1727,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.60-11371-5"
+  - name: "vmess-151.244.213.60-11371-2"
     type: vmess
     server: "151.244.213.60"
     port: 11371
@@ -2797,7 +1736,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.62-1270-7"
+  - name: "vmess-151.244.213.62-1270-2"
     type: vmess
     server: "151.244.213.62"
     port: 1270
@@ -2806,7 +1745,13 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.161-1270-6"
+  - name: "vless-178.94.213.16-52014"
+    type: vless
+    server: "178.94.213.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vmess-64.204.147.161-1270-2"
     type: vmess
     server: "64.204.147.161"
     port: 1270
@@ -2815,7 +1760,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-64.204.147.69-11371-3"
+  - name: "vmess-64.204.147.69-11371"
     type: vmess
     server: "64.204.147.69"
     port: 11371
@@ -2824,7 +1769,7 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-82.153.62.44-1270-4"
+  - name: "vmess-82.153.62.44-1270"
     type: vmess
     server: "82.153.62.44"
     port: 1270
@@ -2833,7 +1778,53 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-  - name: "vmess-151.244.213.51-11371-6"
+  - name: "vless-38.114.120.97-52014"
+    type: vless
+    server: "38.114.120.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vmess-202.50.253.69-11371"
+    type: vmess
+    server: "202.50.253.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-19636dx.pl15.hollins.pics-443"
+    type: vless
+    server: "19636dx.pl15.hollins.pics"
+    port: 443
+    uuid: "8bb9eb74-b75c-42a5-8679-eec47e8169ec"
+    client-fingerprint: "chrome"
+  - name: "vmess-151.242.20.26-1270"
+    type: vmess
+    server: "151.242.20.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-146.235.213.231-8443"
+    type: vless
+    server: "146.235.213.231"
+    port: 8443
+    uuid: "1a7bd342-f410-4d08-bd52-124ac97f01df"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "146.235.213.231"
+  - name: "vless-9.247.54.226-443"
+    type: vless
+    server: "9.247.54.226"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "firefox"
+  - name: "vmess-151.244.213.51-11371-2"
     type: vmess
     server: "151.244.213.51"
     port: 11371
@@ -2841,7 +1832,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-151.244.213.33-11371-4"
+  - name: "vmess-151.244.213.33-11371-2"
     type: vmess
     server: "151.244.213.33"
     port: 11371
@@ -2849,7 +1840,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-151.244.213.42-11371-5"
+  - name: "vmess-151.244.213.42-11371-2"
     type: vmess
     server: "151.244.213.42"
     port: 11371
@@ -2857,7 +1848,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-151.244.213.53-1270-3"
+  - name: "vmess-151.244.213.53-1270-2"
     type: vmess
     server: "151.244.213.53"
     port: 1270
@@ -2865,7 +1856,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-64.204.147.251-1270-7"
+  - name: "vmess-64.204.147.251-1270-2"
     type: vmess
     server: "64.204.147.251"
     port: 1270
@@ -2873,7 +1864,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-64.204.147.53-1270-6"
+  - name: "vmess-64.204.147.53-1270-2"
     type: vmess
     server: "64.204.147.53"
     port: 1270
@@ -2881,7 +1872,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-64.204.147.69-11371-4"
+  - name: "vmess-64.204.147.69-11371-2"
     type: vmess
     server: "64.204.147.69"
     port: 11371
@@ -2889,7 +1880,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-82.153.62.44-1270-5"
+  - name: "vmess-82.153.62.44-1270-2"
     type: vmess
     server: "82.153.62.44"
     port: 1270
@@ -2897,7 +1888,23 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
-  - name: "vmess-38.86.135.39-1270-3"
+  - name: "vmess-202.50.253.69-11371-2"
+    type: vmess
+    server: "202.50.253.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "vmess-151.242.20.26-1270-2"
+    type: vmess
+    server: "151.242.20.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "vmess-38.86.135.39-1270-2"
     type: vmess
     server: "38.86.135.39"
     port: 1270
@@ -2905,6 +1912,395 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: true
+  - name: "vless-217.119.143.9-52014"
+    type: vless
+    server: "217.119.143.9"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-119.59.98.52-443"
+    type: vless
+    server: "119.59.98.52"
+    port: 443
+    uuid: "64f1b1f0-6544-41c0-9ebf-c57997383b63"
+    client-fingerprint: "chrome"
+  - name: "vless-140.174.60.5-443"
+    type: vless
+    server: "140.174.60.5"
+    port: 443
+    uuid: "1fc77a9a-def5-4dd1-8700-d588f630190a"
+    client-fingerprint: "chrome"
+  - name: "vless-108.181.14.35-443"
+    type: vless
+    server: "108.181.14.35"
+    port: 443
+    uuid: "0c537c79-8bf2-450b-a713-6cbe938df91c"
+    client-fingerprint: "chrome"
+  - name: "vless-wepvw595e.szf-797q4z0thq1j-node.552213.xyz-5105"
+    type: vless
+    server: "wepvw595e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 5105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-t9bn3x2ge.szf-797q4z0thq1j-node.552213.xyz-5105"
+    type: vless
+    server: "t9bn3x2ge.szf-797q4z0thq1j-node.552213.xyz"
+    port: 5105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-2ny35wm3e.szf-797q4z0thq1j-node.552213.xyz-5105"
+    type: vless
+    server: "2ny35wm3e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 5105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-p7xw50tze.szf-797q4z0thq1j-node.552213.xyz-29105"
+    type: vless
+    server: "p7xw50tze.szf-797q4z0thq1j-node.552213.xyz"
+    port: 29105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-bg.puflino.com-443"
+    type: vless
+    server: "bg.puflino.com"
+    port: 443
+    uuid: "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9"
+    tls: true
+    servername: "bg.guildharbor.net"
+    client-fingerprint: "firefox"
+  - name: "vless-151.244.213.34-52014"
+    type: vless
+    server: "151.244.213.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vmess-151.244.213.42-11371-3"
+    type: vmess
+    server: "151.244.213.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vmess-151.244.213.44-1270"
+    type: vmess
+    server: "151.244.213.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vmess-151.244.213.62-1270-3"
+    type: vmess
+    server: "151.244.213.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vmess-151.244.213.33-11371-3"
+    type: vmess
+    server: "151.244.213.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vless-185.206.170.102-443"
+    type: vless
+    server: "185.206.170.102"
+    port: 443
+    uuid: "da0c11c7-d837-4727-a018-ee7ae38be7bd"
+    client-fingerprint: "chrome"
+  - name: "vless-ab9f61x.de27.hopnode.icu-443"
+    type: vless
+    server: "ab9f61x.de27.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    client-fingerprint: "firefox"
+  - name: "vless-196.240.7.8-443"
+    type: vless
+    server: "196.240.7.8"
+    port: 443
+    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
+    tls: true
+    servername: "bc28780a.ferrin.uk"
+    client-fingerprint: "firefox"
+  - name: "vless-169.40.37.229-443"
+    type: vless
+    server: "169.40.37.229"
+    port: 443
+    uuid: "71200edc-e9b3-427c-bb41-e0fee2e09e99"
+    client-fingerprint: "firefox"
+  - name: "ss-8.211.31.20-443"
+    type: ss
+    server: "8.211.31.20"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "ss-47.245.170.82-443"
+    type: ss
+    server: "47.245.170.82"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "vmess-64.204.147.69-11371-3"
+    type: vmess
+    server: "64.204.147.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vless-46.28.65.25-443"
+    type: vless
+    server: "46.28.65.25"
+    port: 443
+    uuid: "ec1195e3-3dba-455b-b289-87c54b105c73"
+    client-fingerprint: "chrome"
+  - name: "ss-3.79.185.165-443"
+    type: ss
+    server: "3.79.185.165"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "vless-185.235.137.80-443"
+    type: vless
+    server: "185.235.137.80"
+    port: 443
+    uuid: "06a3a1e6-5ab7-425c-8e25-15a7845dc59a"
+    tls: true
+    servername: "de9.hagrid-connected.com"
+    client-fingerprint: "firefox"
+  - name: "vless-r7.pythonmakemigreat.wiki-8443"
+    type: vless
+    server: "r7.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    client-fingerprint: "safari"
+  - name: "vless-r8.pythonmakemigreat.wiki-8443"
+    type: vless
+    server: "r8.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    client-fingerprint: "firefox"
+  - name: "vless-31.77.30.169-8443"
+    type: vless
+    server: "31.77.30.169"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    tls: true
+    servername: "ee1.relayhub.icu"
+    client-fingerprint: "firefox"
+  - name: "vless-d5mxdhc3e.szf-797q4z0thq1j-node.552213.xyz-18105"
+    type: vless
+    server: "d5mxdhc3e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 18105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-154.62.226.179-443"
+    type: vless
+    server: "154.62.226.179"
+    port: 443
+    uuid: "f357b6d2-3b94-4f7e-9427-e17738544c7c"
+    client-fingerprint: "chrome"
+  - name: "ss-54.36.209.221-22"
+    type: ss
+    server: "54.36.209.221"
+    port: 22
+    cipher: "chacha20-ietf-poly1305"
+    password: "rvwD6ST56X0IqCVxinkkz7"
+  - name: "vless-z02io5i0e.szf-797q4z0thq1j-node.552213.xyz-11105"
+    type: vless
+    server: "z02io5i0e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 11105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-103.238.227.211-21003"
+    type: vless
+    server: "103.238.227.211"
+    port: 21003
+    uuid: "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a"
+    client-fingerprint: "chrome"
+  - name: "vless-103.238.227.211-21004"
+    type: vless
+    server: "103.238.227.211"
+    port: 21004
+    uuid: "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a"
+    client-fingerprint: "chrome"
+  - name: "vless-2kw6uan7e.szf-797q4z0thq1j-node.552213.xyz-1105"
+    type: vless
+    server: "2kw6uan7e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 1105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-168.110.215.172-8443"
+    type: vless
+    server: "168.110.215.172"
+    port: 8443
+    uuid: "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "168.110.215.172"
+  - name: "vless-14l4y4cde.szf-797q4z0thq1j-node.552213.xyz-14105"
+    type: vless
+    server: "14l4y4cde.szf-797q4z0thq1j-node.552213.xyz"
+    port: 14105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vmess-202.50.253.69-11371-3"
+    type: vmess
+    server: "202.50.253.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    tls: true
+  - name: "vless-u0vacgfae.szf-797q4z0thq1j-node.552213.xyz-20105"
+    type: vless
+    server: "u0vacgfae.szf-797q4z0thq1j-node.552213.xyz"
+    port: 20105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-5t1lkef1e.szf-797q4z0thq1j-node.552213.xyz-36105"
+    type: vless
+    server: "5t1lkef1e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 36105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-hmi6964we.szf-797q4z0thq1j-node.552213.xyz-32105"
+    type: vless
+    server: "hmi6964we.szf-797q4z0thq1j-node.552213.xyz"
+    port: 32105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-164.37.224.249-443"
+    type: vless
+    server: "164.37.224.249"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "qq"
+  - name: "vless-foriran.captain-na.com-49448"
+    type: vless
+    server: "foriran.captain-na.com"
+    port: 49448
+    uuid: "0aee6f21-b9cc-47e4-a447-c83d0976d57c"
+    client-fingerprint: "chrome"
+  - name: "vless-167.17.33.127-49448"
+    type: vless
+    server: "167.17.33.127"
+    port: 49448
+    uuid: "0aee6f21-b9cc-47e4-a447-c83d0976d57c"
+    client-fingerprint: "chrome"
+  - name: "vless-195.123.217.226-443"
+    type: vless
+    server: "195.123.217.226"
+    port: 443
+    uuid: "6688df19-344d-43a4-a88e-74818287e3d2"
+    client-fingerprint: "chrome"
+  - name: "vless-bly5padwe.szf-797q4z0thq1j-node.552213.xyz-31105"
+    type: vless
+    server: "bly5padwe.szf-797q4z0thq1j-node.552213.xyz"
+    port: 31105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-82.41.188.145-443"
+    type: vless
+    server: "82.41.188.145"
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    client-fingerprint: "chrome"
+  - name: "vless-ug19c59le.szf-797q4z0thq1j-node.552213.xyz-22105"
+    type: vless
+    server: "ug19c59le.szf-797q4z0thq1j-node.552213.xyz"
+    port: 22105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-196.196.148.227-443"
+    type: vless
+    server: "196.196.148.227"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    client-fingerprint: "chrome"
+  - name: "vless-109.66.98.61-443"
+    type: vless
+    server: "109.66.98.61"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    client-fingerprint: "firefox"
+  - name: "vless-217.142.185.237-2053"
+    type: vless
+    server: "217.142.185.237"
+    port: 2053
+    uuid: "5c03c190-b7e7-40ee-bdff-df71a1be8e29"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "217.142.185.237"
+  - name: "vless-213.35.126.38-443"
+    type: vless
+    server: "213.35.126.38"
+    port: 443
+    uuid: "9744a73b-359d-4524-818d-0935f015692c"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "213.35.126.38"
+  - name: "vless-164.5.225.111-443"
+    type: vless
+    server: "164.5.225.111"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    client-fingerprint: "firefox"
+  - name: "vless-piracy-android.video-streams.org-443"
+    type: vless
+    server: "piracy-android.video-streams.org"
+    port: 443
+    uuid: "d2285863-72f2-4ba5-8046-21f5066877ab"
+    tls: true
+    servername: "piracy-android.video-streams.org"
+    network: ws
+    ws-opts:
+      "path": "/ws"
+      headers:
+        "Host": "piracy-android.video-streams.org"
+    client-fingerprint: "chrome"
+  - name: "vless-2.27.197.1-443"
+    type: vless
+    server: "2.27.197.1"
+    port: 443
+    uuid: "3835ddf1-0858-47f9-9bf4-38e6b9db5aa2"
+    client-fingerprint: "firefox"
+  - name: "vless-38.180.90.30-443"
+    type: vless
+    server: "38.180.90.30"
+    port: 443
+    uuid: "d2f54800-2f9d-47e8-b358-823db05b6fb4"
+    client-fingerprint: "chrome"
+  - name: "vless-pl.puflino.com-443"
+    type: vless
+    server: "pl.puflino.com"
+    port: 443
+    uuid: "a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9"
+    tls: true
+    servername: "pl.edgyeft.uk"
+    client-fingerprint: "unsafe"
+  - name: "ss-185.116.173.18-19999"
+    type: ss
+    server: "185.116.173.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-kqfpwq44e.szf-797q4z0thq1j-node.552213.xyz-16105"
+    type: vless
+    server: "kqfpwq44e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 16105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
   - name: "ss-68.67.199.108-19999"
     type: ss
     server: "68.67.199.108"
@@ -2965,7 +2361,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-178.93.212.153-19999-3"
+  - name: "ss-178.93.212.153-19999-2"
     type: ss
     server: "178.93.212.153"
     port: 19999
@@ -3055,7 +2451,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.242.20.27-19999-2"
+  - name: "ss-151.242.20.27-19999"
     type: ss
     server: "151.242.20.27"
     port: 19999
@@ -3409,7 +2805,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-66.163.114.246-19999-3"
+  - name: "ss-66.163.114.246-19999-2"
     type: ss
     server: "66.163.114.246"
     port: 19999
@@ -3421,7 +2817,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.145-19999-5"
+  - name: "ss-82.153.62.145-19999-2"
     type: ss
     server: "82.153.62.145"
     port: 19999
@@ -3457,7 +2853,7 @@ proxies:
     port: 443
     cipher: "aes-128-cfb"
     password: "shadowsocks"
-  - name: "ss-82.153.62.18-19999-3"
+  - name: "ss-82.153.62.18-19999-2"
     type: ss
     server: "82.153.62.18"
     port: 19999
@@ -3481,7 +2877,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.153.62.99-19999-3"
+  - name: "ss-82.153.62.99-19999-2"
     type: ss
     server: "82.153.62.99"
     port: 19999
@@ -3685,7 +3081,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-178.93.212.72-19999-3"
+  - name: "ss-178.93.212.72-19999-2"
     type: ss
     server: "178.93.212.72"
     port: 19999
@@ -3733,7 +3129,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.201-8080-2"
+  - name: "ss-82.38.31.201-8080"
     type: ss
     server: "82.38.31.201"
     port: 8080
@@ -3745,7 +3141,7 @@ proxies:
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-193.29.139.198-8080-3"
+  - name: "ss-193.29.139.198-8080-2"
     type: ss
     server: "193.29.139.198"
     port: 8080
@@ -3823,7 +3219,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-152.233.20.235-19999-3"
+  - name: "ss-152.233.20.235-19999-2"
     type: ss
     server: "152.233.20.235"
     port: 19999
@@ -3859,7 +3255,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.203-8080-3"
+  - name: "ss-82.38.31.203-8080-2"
     type: ss
     server: "82.38.31.203"
     port: 8080
@@ -3913,7 +3309,7 @@ proxies:
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-82.38.31.216-8080-3"
+  - name: "ss-82.38.31.216-8080-2"
     type: ss
     server: "82.38.31.216"
     port: 8080
@@ -3955,7 +3351,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.207-8080-3"
+  - name: "ss-82.38.31.207-8080-2"
     type: ss
     server: "82.38.31.207"
     port: 8080
@@ -4033,7 +3429,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-82.38.31.213-8080-2"
+  - name: "ss-82.38.31.213-8080"
     type: ss
     server: "82.38.31.213"
     port: 8080
@@ -4153,13 +3549,13 @@ proxies:
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
-  - name: "ss-151.244.213.9-19999-5"
+  - name: "ss-151.244.213.9-19999-2"
     type: ss
     server: "151.244.213.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.45-19999-4"
+  - name: "ss-151.244.213.45-19999-2"
     type: ss
     server: "151.244.213.45"
     port: 19999
@@ -4189,7 +3585,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.54-19999-5"
+  - name: "ss-151.244.213.54-19999-2"
     type: ss
     server: "151.244.213.54"
     port: 19999
@@ -4255,7 +3651,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.22-19999-3"
+  - name: "ss-167.17.64.22-19999-2"
     type: ss
     server: "167.17.64.22"
     port: 19999
@@ -4315,7 +3711,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-172.99.189.142-19999-3"
+  - name: "ss-172.99.189.142-19999-2"
     type: ss
     server: "172.99.189.142"
     port: 19999
@@ -4399,7 +3795,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-158.173.18.209-19999-3"
+  - name: "ss-158.173.18.209-19999-2"
     type: ss
     server: "158.173.18.209"
     port: 19999
@@ -4423,13 +3819,13 @@ proxies:
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
-  - name: "ss-216.106.176.112-19999-3"
+  - name: "ss-216.106.176.112-19999-2"
     type: ss
     server: "216.106.176.112"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-151.244.213.27-19999-4"
+  - name: "ss-151.244.213.27-19999-2"
     type: ss
     server: "151.244.213.27"
     port: 19999
@@ -4477,7 +3873,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.107.74-19999-3"
+  - name: "ss-149.88.107.74-19999-2"
     type: ss
     server: "149.88.107.74"
     port: 19999
@@ -4507,13 +3903,13 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-149.88.107.47-19999-3"
+  - name: "ss-149.88.107.47-19999-2"
     type: ss
     server: "149.88.107.47"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-152.233.3.33-19999-3"
+  - name: "ss-152.233.3.33-19999-2"
     type: ss
     server: "152.233.3.33"
     port: 19999
@@ -4555,7 +3951,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.109.228.110-19999-3"
+  - name: "ss-38.109.228.110-19999-2"
     type: ss
     server: "38.109.228.110"
     port: 19999
@@ -4609,7 +4005,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-186.190.215.207-19999-2"
+  - name: "ss-186.190.215.207-19999"
     type: ss
     server: "186.190.215.207"
     port: 19999
@@ -4651,7 +4047,7 @@ proxies:
     port: 8080
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
-  - name: "ss-178.83.185.156-8080-2"
+  - name: "ss-178.83.185.156-8080"
     type: ss
     server: "178.83.185.156"
     port: 8080
@@ -4753,7 +4149,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.27-19999-3"
+  - name: "ss-167.17.64.27-19999-2"
     type: ss
     server: "167.17.64.27"
     port: 19999
@@ -4859,7 +4255,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-167.17.64.175-19999-3"
+  - name: "ss-167.17.64.175-19999-2"
     type: ss
     server: "167.17.64.175"
     port: 19999
@@ -4901,7 +4297,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-38.86.135.39-19999-3"
+  - name: "ss-38.86.135.39-19999-2"
     type: ss
     server: "38.86.135.39"
     port: 19999
@@ -4949,7 +4345,7 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "ss-79.127.184.75-19999-2"
+  - name: "ss-79.127.184.75-19999"
     type: ss
     server: "79.127.184.75"
     port: 19999
@@ -5015,6 +4411,12 @@ proxies:
     port: 9050
     cipher: "aes-256-cfb"
     password: "FG5ddLsMPbV5CutE"
+  - name: "ss-5.188.181.201-9031"
+    type: ss
+    server: "5.188.181.201"
+    port: 9031
+    cipher: "aes-256-cfb"
+    password: "BwcAUZk8hUFAkDGN"
   - name: "ss-5.188.181.201-9014"
     type: ss
     server: "5.188.181.201"
@@ -5093,6 +4495,12 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.207.142.92-3443-2"
+    type: ss
+    server: "38.207.142.92"
+    port: 3443
+    cipher: "chacha20-ietf-poly1305"
+    password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
   - name: "vmess-152.67.8.205-80"
     type: vmess
     server: "152.67.8.205"
@@ -5133,7 +4541,7 @@ proxies:
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
-  - name: "ss-141.98.101.178-443-3"
+  - name: "ss-141.98.101.178-443-2"
     type: ss
     server: "141.98.101.178"
     port: 443
@@ -5416,7 +4824,7 @@ proxies:
     port: 51628
     cipher: "chacha20-ietf-poly1305"
     password: "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
-  - name: "ss-82.38.31.178-8080-2"
+  - name: "ss-82.38.31.178-8080"
     type: ss
     server: "82.38.31.178"
     port: 8080
@@ -9682,7 +9090,7 @@ proxies:
       "path": "/"
       headers:
         "Host": "namer-us-sea-01-edgecast.qdns.live"
-  - name: "ss-108.181.122.170-443-2"
+  - name: "ss-108.181.122.170-443"
     type: ss
     server: "108.181.122.170"
     port: 443
@@ -10061,12 +9469,6 @@ proxies:
     network: ws
     ws-opts:
       "path": "/A2DJOPFT"
-  - name: "ss-43.207.68.169-443"
-    type: ss
-    server: "43.207.68.169"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
   - name: "trojan-103.168.56.77-443"
     type: trojan
     server: "103.168.56.77"
@@ -10631,12 +10033,6 @@ proxies:
     uuid: "6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147"
     alterId: 0
     cipher: "auto"
-  - name: "ss-13.250.46.178-443"
-    type: ss
-    server: "13.250.46.178"
-    port: 443
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
   - name: "vmess-172.64.150.57-2082"
     type: vmess
     server: "172.64.150.57"
@@ -16752,3 +16148,902 @@ proxies:
       "path": "/"
       headers:
         "Host": "081d1aad-rwcsg0-1n7jq.bn.p5pv.com"
+  - name: "vless-150.241.87.52-443"
+    type: vless
+    server: "150.241.87.52"
+    port: 443
+    uuid: "ecc0e60a-f2cc-4266-8353-b228df89730a"
+    client-fingerprint: "chrome"
+  - name: "ss-151.244.213.45-19999-3"
+    type: ss
+    server: "151.244.213.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.244.213.54-19999-3"
+    type: ss
+    server: "151.244.213.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.244.213.9-19999-3"
+    type: ss
+    server: "151.244.213.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.244.213.27-19999-3"
+    type: ss
+    server: "151.244.213.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.153.62.99-19999-3"
+    type: ss
+    server: "82.153.62.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.153.62.18-19999-3"
+    type: ss
+    server: "82.153.62.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-64.204.147.90-19999-2"
+    type: ss
+    server: "64.204.147.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-82.153.62.145-19999-3"
+    type: ss
+    server: "82.153.62.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-151.242.31.117-19999-3"
+    type: ss
+    server: "151.242.31.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-93.177.115.99-19999-3"
+    type: ss
+    server: "93.177.115.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-93.177.115.63-19999-3"
+    type: ss
+    server: "93.177.115.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.109.228.110-19999-3"
+    type: ss
+    server: "38.109.228.110"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.27-19999-3"
+    type: ss
+    server: "167.17.64.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-172.99.189.142-19999-3"
+    type: ss
+    server: "172.99.189.142"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.175-19999-3"
+    type: ss
+    server: "167.17.64.175"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-167.17.64.22-19999-3"
+    type: ss
+    server: "167.17.64.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-141.98.101.178-443-3"
+    type: ss
+    server: "141.98.101.178"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+  - name: "ss-8.216.18.167-5555-2"
+    type: ss
+    server: "8.216.18.167"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.14.14-5555-2"
+    type: ss
+    server: "8.216.14.14"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.17.52-5555-2"
+    type: ss
+    server: "8.216.17.52"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.9.154-5555-2"
+    type: ss
+    server: "8.216.9.154"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.18.189-5555-2"
+    type: ss
+    server: "8.216.18.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.9.42-5555-2"
+    type: ss
+    server: "8.216.9.42"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.15.30-5555-2"
+    type: ss
+    server: "8.216.15.30"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.6.19-5555-2"
+    type: ss
+    server: "8.216.6.19"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.18.170-5555-2"
+    type: ss
+    server: "8.216.18.170"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.211.130.59-5555-2"
+    type: ss
+    server: "8.211.130.59"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.209.249.190-5555-2"
+    type: ss
+    server: "8.209.249.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.209.221.90-5555-2"
+    type: ss
+    server: "8.209.221.90"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-8.216.17.189-5555-2"
+    type: ss
+    server: "8.216.17.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+  - name: "ss-82.38.31.216-8080-3"
+    type: ss
+    server: "82.38.31.216"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.207-8080-3"
+    type: ss
+    server: "82.38.31.207"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-82.38.31.203-8080-3"
+    type: ss
+    server: "82.38.31.203"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-193.29.139.198-8080-3"
+    type: ss
+    server: "193.29.139.198"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+  - name: "ss-149.88.107.74-19999-3"
+    type: ss
+    server: "149.88.107.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-149.88.107.47-19999-3"
+    type: ss
+    server: "149.88.107.47"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-23.108.41.72-19999-2"
+    type: ss
+    server: "23.108.41.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-66.163.114.246-19999-3"
+    type: ss
+    server: "66.163.114.246"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-216.106.176.112-19999-3"
+    type: ss
+    server: "216.106.176.112"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-67.220.74.31-19999-3"
+    type: ss
+    server: "67.220.74.31"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-38.99.82.25-19999-3"
+    type: ss
+    server: "38.99.82.25"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-158.173.4.9-19999-3"
+    type: ss
+    server: "158.173.4.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vmess-151.244.213.44-1270-2"
+    type: vmess
+    server: "151.244.213.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.62-1270-4"
+    type: vmess
+    server: "151.244.213.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "ss-8.211.31.20-443-2"
+    type: ss
+    server: "8.211.31.20"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "vmess-202.50.253.69-11371-4"
+    type: vmess
+    server: "202.50.253.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "ss-185.116.173.18-19999-2"
+    type: ss
+    server: "185.116.173.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ss-185.184.128.1-22-2"
+    type: ss
+    server: "185.184.128.1"
+    port: 22
+    cipher: "chacha20-ietf-poly1305"
+    password: "YxcLKKJQXxQYojaF"
+  - name: "vless-177.202.94.2-443"
+    type: vless
+    server: "177.202.94.2"
+    port: 443
+    uuid: "3835ddf1-0858-47f9-9bf4-38e6b9db5aa2"
+    client-fingerprint: "chrome"
+  - name: "vless-64.204.147.88-52014"
+    type: vless
+    server: "64.204.147.88"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "chrome"
+  - name: "vless-b6g339s9e.szf-797q4z0thq1j-node.552213.xyz-2105"
+    type: vless
+    server: "b6g339s9e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 2105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-196.240.4.34-443"
+    type: vless
+    server: "196.240.4.34"
+    port: 443
+    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
+    client-fingerprint: "chrome"
+  - name: "vless-196.240.7.7-443"
+    type: vless
+    server: "196.240.7.7"
+    port: 443
+    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
+    client-fingerprint: "chrome"
+  - name: "vless-api.ferrin.uk-443"
+    type: vless
+    server: "api.ferrin.uk"
+    port: 443
+    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
+    client-fingerprint: "chrome"
+  - name: "vless-13.141.36.33-443"
+    type: vless
+    server: "13.141.36.33"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    client-fingerprint: "chrome"
+  - name: "vless-img.tworiverssoftware.com-2082"
+    type: vless
+    server: "img.tworiverssoftware.com"
+    port: 2082
+    uuid: "ss-T-ELEGRAM-ID-%40conf0088"
+  - name: "vless-img.tworiverssoftware.com-8880"
+    type: vless
+    server: "img.tworiverssoftware.com"
+    port: 8880
+    uuid: "ss-T-ELEGRAM-ID-%40conf0088"
+    network: ws
+    ws-opts:
+      "path": "/"
+      headers:
+        "Host": "delosa.de"
+  - name: "vmess-64.204.147.161-1270-3"
+    type: vmess
+    server: "64.204.147.161"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-64.204.147.89-1270-3"
+    type: vmess
+    server: "64.204.147.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-82.153.62.44-1270-3"
+    type: vmess
+    server: "82.153.62.44"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.6-11371"
+    type: vmess
+    server: "151.244.213.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.60-11371-3"
+    type: vmess
+    server: "151.244.213.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-64.204.147.53-1270-3"
+    type: vmess
+    server: "64.204.147.53"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.51-11371-3"
+    type: vmess
+    server: "151.244.213.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-64.204.147.89-1270-4"
+    type: vmess
+    server: "64.204.147.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "vmess-64.204.147.161-1270-4"
+    type: vmess
+    server: "64.204.147.161"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+  - name: "vless-187.55.160.118-443"
+    type: vless
+    server: "187.55.160.118"
+    port: 443
+    uuid: "03d92e9d-fded-4cde-85a8-619bec6cfe1c"
+    client-fingerprint: "qq"
+  - name: "ss-31.57.98.9-19999"
+    type: ss
+    server: "31.57.98.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-196.240.4.35-443"
+    type: vless
+    server: "196.240.4.35"
+    port: 443
+    uuid: "bc28780a-98a3-409f-9343-70bf2260f31e"
+    client-fingerprint: "chrome"
+  - name: "vless-kx7.pythonmakemigreat.wiki-8443"
+    type: vless
+    server: "kx7.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    client-fingerprint: "safari"
+  - name: "vless-46.28.70.173-443"
+    type: vless
+    server: "46.28.70.173"
+    port: 443
+    uuid: "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347"
+    client-fingerprint: "chrome"
+  - name: "ss-185.116.173.9-19999"
+    type: ss
+    server: "185.116.173.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-64.204.147.232-52014"
+    type: vless
+    server: "64.204.147.232"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "ss-157.254.25.9-19999"
+    type: ss
+    server: "157.254.25.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-r9.pythonmakemigreat.wiki-8443"
+    type: vless
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    client-fingerprint: "safari"
+  - name: "vless-185.116.173.16-52014"
+    type: vless
+    server: "185.116.173.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-82.153.62.97-52014"
+    type: vless
+    server: "82.153.62.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-135.126.85.18-443"
+    type: vless
+    server: "135.126.85.18"
+    port: 443
+    uuid: "e4fbe023-396f-4a12-aee7-7ebe84d7dac8"
+    client-fingerprint: "qq"
+  - name: "ss-167.88.63.29-19999"
+    type: ss
+    server: "167.88.63.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-138.124.78.116-443"
+    type: vless
+    server: "138.124.78.116"
+    port: 443
+    uuid: "c3b671ab-3673-4ec9-9a98-e027401c8e08"
+    client-fingerprint: "firefox"
+  - name: "vless-dl.code-academy.ir-443"
+    type: vless
+    server: "dl.code-academy.ir"
+    port: 443
+    uuid: "d8dae5bb-3e09-43d4-a04f-da224cb80486"
+    network: ws
+    ws-opts:
+      "path": "/?ed=2048fp=chrome"
+      headers:
+        "Host": "dl.code-academy.ir"
+  - name: "vless-trn14.mobileemdad.top-443"
+    type: vless
+    server: "trn14.mobileemdad.top"
+    port: 443
+    uuid: "d8dae5bb-3e09-43d4-a04f-da224cb80486"
+    client-fingerprint: "chrome"
+  - name: "vless-191.217.244.210-443"
+    type: vless
+    server: "191.217.244.210"
+    port: 443
+    uuid: "0ddc8954-b7ea-4f61-8a4e-56d6341fcd41"
+    client-fingerprint: "firefox"
+  - name: "vless-138.124.78.116-8445"
+    type: vless
+    server: "138.124.78.116"
+    port: 8445
+    uuid: "c3b671ab-3673-4ec9-9a98-e027401c8e08"
+    client-fingerprint: "firefox"
+  - name: "vless-support.zoom.us.vltj.qzz.io-443"
+    type: vless
+    server: "support.zoom.us.vltj.qzz.io"
+    port: 443
+    uuid: "506e4a91-1d05-5683-b84c-2113f673cb19"
+    network: ws
+    ws-opts:
+      "path": "/id-pusatfp=chrome"
+      headers:
+        "Host": "support.zoom.us.vltj.qzz.io"
+  - name: "vless-104.26.15.138-2053"
+    type: vless
+    server: "104.26.15.138"
+    port: 2053
+    uuid: "7b102311-43fd-4e8f-877e-8090623c101d"
+    network: ws
+    ws-opts:
+      "path": "/fp=chrome"
+      headers:
+        "Host": "vp21.cc.cd"
+  - name: "vless-wtsvq1kce.szf-797q4z0thq1j-node.552213.xyz-13105"
+    type: vless
+    server: "wtsvq1kce.szf-797q4z0thq1j-node.552213.xyz"
+    port: 13105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vmess-151.244.213.35-1270"
+    type: vmess
+    server: "151.244.213.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.42-11371-4"
+    type: vmess
+    server: "151.244.213.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-190.93.244.166-2096"
+    type: vless
+    server: "190.93.244.166"
+    port: 2096
+    uuid: "b2853d19-fada-44dc-8d44-967d1af122e0"
+    network: ws
+    ws-opts:
+      "path": "/eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=fp=chrome"
+      headers:
+        "Host": "wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev"
+  - name: "vless-arubcheck2.footballfantasyforum.com-8443"
+    type: vless
+    server: "arubcheck2.footballfantasyforum.com"
+    port: 8443
+    uuid: "01446051-b2fc-4f3d-a85c-7c211e6d5da9"
+    client-fingerprint: "chrome"
+  - name: "vless-c2a3fcg.de27.hopnode.icu-443"
+    type: vless
+    server: "c2a3fcg.de27.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    client-fingerprint: "firefox"
+  - name: "vmess-64.204.147.53-1270-4"
+    type: vmess
+    server: "64.204.147.53"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "ss-47.245.170.82-443-2"
+    type: ss
+    server: "47.245.170.82"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "vmess-64.204.147.251-1270-3"
+    type: vmess
+    server: "64.204.147.251"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "ss-47.245.173.254-443"
+    type: ss
+    server: "47.245.173.254"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "vless-tm73vmu1e.szf-797q4z0thq1j-node.552213.xyz-18105"
+    type: vless
+    server: "tm73vmu1e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 18105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-emoghc40e.szf-797q4z0thq1j-node.552213.xyz-11105"
+    type: vless
+    server: "emoghc40e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 11105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-38.114.120.110-52014"
+    type: vless
+    server: "38.114.120.110"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vmess-176.126.192.15-11371"
+    type: vmess
+    server: "176.126.192.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-9rc8oqkne.szf-797q4z0thq1j-node.552213.xyz-13105"
+    type: vless
+    server: "9rc8oqkne.szf-797q4z0thq1j-node.552213.xyz"
+    port: 13105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vmess-157.254.25.8-1270"
+    type: vmess
+    server: "157.254.25.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vless-b0mqolfse.szf-797q4z0thq1j-node.552213.xyz-21105"
+    type: vless
+    server: "b0mqolfse.szf-797q4z0thq1j-node.552213.xyz"
+    port: 21105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-wz8j2304e.szf-797q4z0thq1j-node.552213.xyz-34105"
+    type: vless
+    server: "wz8j2304e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 34105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-217.217.250.170-443"
+    type: vless
+    server: "217.217.250.170"
+    port: 443
+    uuid: "0fcaa241-ef61-41a2-89b8-55e8e668ead8"
+    client-fingerprint: "chrome"
+  - name: "vless-d6lhay6se.szf-797q4z0thq1j-node.552213.xyz-12105"
+    type: vless
+    server: "d6lhay6se.szf-797q4z0thq1j-node.552213.xyz"
+    port: 12105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-3rzot6dfe.szf-797q4z0thq1j-node.552213.xyz-6105"
+    type: vless
+    server: "3rzot6dfe.szf-797q4z0thq1j-node.552213.xyz"
+    port: 6105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-96.62.214.20-443"
+    type: vless
+    server: "96.62.214.20"
+    port: 443
+    uuid: "de992a29-f171-457c-9ef3-ee6c74c55097"
+    client-fingerprint: "chrome"
+  - name: "vless-6qdbkyhke.szf-797q4z0thq1j-node.552213.xyz-22105"
+    type: vless
+    server: "6qdbkyhke.szf-797q4z0thq1j-node.552213.xyz"
+    port: 22105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-0sqqf9h5e.szf-797q4z0thq1j-node.552213.xyz-29105"
+    type: vless
+    server: "0sqqf9h5e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 29105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-3jhu2nk0e.szf-797q4z0thq1j-node.552213.xyz-16105"
+    type: vless
+    server: "3jhu2nk0e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 16105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-o0oh5o9te.szf-797q4z0thq1j-node.552213.xyz-33105"
+    type: vless
+    server: "o0oh5o9te.szf-797q4z0thq1j-node.552213.xyz"
+    port: 33105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-107.149.126.23-443"
+    type: vless
+    server: "107.149.126.23"
+    port: 443
+    uuid: "cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5"
+    client-fingerprint: "chrome"
+  - name: "vless-tsztbop4e.szf-797q4z0thq1j-node.552213.xyz-20105"
+    type: vless
+    server: "tsztbop4e.szf-797q4z0thq1j-node.552213.xyz"
+    port: 20105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-498929kie.szf-797q4z0thq1j-node.552213.xyz-31105"
+    type: vless
+    server: "498929kie.szf-797q4z0thq1j-node.552213.xyz"
+    port: 31105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-31.77.56.117-8443"
+    type: vless
+    server: "31.77.56.117"
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    client-fingerprint: "firefox"
+  - name: "vless-idesub2ne.szf-797q4z0thq1j-node.552213.xyz-9105"
+    type: vless
+    server: "idesub2ne.szf-797q4z0thq1j-node.552213.xyz"
+    port: 9105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-9ee68s9ie.szf-797q4z0thq1j-node.552213.xyz-22105"
+    type: vless
+    server: "9ee68s9ie.szf-797q4z0thq1j-node.552213.xyz"
+    port: 22105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-xmhi8txoe.szf-797q4z0thq1j-node.552213.xyz-3105"
+    type: vless
+    server: "xmhi8txoe.szf-797q4z0thq1j-node.552213.xyz"
+    port: 3105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-tkun94xoe.szf-797q4z0thq1j-node.552213.xyz-10105"
+    type: vless
+    server: "tkun94xoe.szf-797q4z0thq1j-node.552213.xyz"
+    port: 10105
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    client-fingerprint: "chrome"
+  - name: "vless-185.116.173.7-52014"
+    type: vless
+    server: "185.116.173.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "random"
+  - name: "vless-193.42.38.158-443"
+    type: vless
+    server: "193.42.38.158"
+    port: 443
+    uuid: "224e5387-a8b9-43e1-b3ae-eef73fe1945c"
+    client-fingerprint: "chrome"
+  - name: "vless-146.196.67.231-443"
+    type: vless
+    server: "146.196.67.231"
+    port: 443
+    uuid: "1f0815cc-b9e7-4511-ad27-c01c73fcbf91"
+    client-fingerprint: "chrome"
+  - name: "vless-109.66.98.63-443"
+    type: vless
+    server: "109.66.98.63"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    client-fingerprint: "firefox"
+  - name: "ss-82.153.62.145-19999-4"
+    type: ss
+    server: "82.153.62.145"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vmess-151.244.213.62-1270-5"
+    type: vmess
+    server: "151.244.213.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.62-1270-6"
+    type: vmess
+    server: "151.244.213.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.42-11371-5"
+    type: vmess
+    server: "151.244.213.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.42-11371-6"
+    type: vmess
+    server: "151.244.213.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-64.204.147.53-1270-5"
+    type: vmess
+    server: "64.204.147.53"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-64.204.147.89-1270-5"
+    type: vmess
+    server: "64.204.147.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.33-11371-4"
+    type: vmess
+    server: "151.244.213.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "vmess-151.244.213.24-11371"
+    type: vmess
+    server: "151.244.213.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
